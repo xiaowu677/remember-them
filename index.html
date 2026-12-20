@@ -1,0 +1,947 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>记住它们 · 灵活脑学校</title>
+  <style>
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+:root {
+  --ink: #193c67;
+  --blue: #187cf4;
+  font: clamp(7.5px, min(1.14vh,1.14vw), 13px) "Noto Sans SC","Microsoft YaHei",sans-serif;
+  color: var(--ink);
+}
+body { margin: 0; min-height: 100vh; min-height: 100dvh; position: relative; background: #ccf2ff; }
+.scenery { position: absolute; inset: 0; background: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAwIDk1MCIgcHJlc2VydmVBc3BlY3RSYXRpbz0ibm9uZSI+CjxzdHlsZT4KICAjbmFycm93IHsgZGlzcGxheTogbm9uZSB9CiAgI25hcnJvdzp0YXJnZXQgeyBkaXNwbGF5OiBpbmxpbmUgfQo8L3N0eWxlPgo8ZGVmcz4KICA8bGluZWFyR3JhZGllbnQgaWQ9InNreSIgeDI9IjAiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjODRkOWZmIi8+PHN0b3Agb2Zmc2V0PSIuNTYiIHN0b3AtY29sb3I9IiNkN2Y2ZmYiLz48c3RvcCBvZmZzZXQ9Ii44MyIgc3RvcC1jb2xvcj0iI2ZmZmRkYiIvPjwvbGluZWFyR3JhZGllbnQ+CiAgPGxpbmVhckdyYWRpZW50IGlkPSJncmFzcyIgeDI9IjAiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjYmJlZDY1Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNmVkNzc1Ii8+PC9saW5lYXJHcmFkaWVudD4KICA8bGluZWFyR3JhZGllbnQgaWQ9Im5lYXIiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2QyZjc3OSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2E0ZTc2NCIvPjwvbGluZWFyR3JhZGllbnQ+CiAgPGxpbmVhckdyYWRpZW50IGlkPSJidXNoIiB4Mj0iMCIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiM3ZGU3OGIiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMyN2I2OGIiLz48L2xpbmVhckdyYWRpZW50PgogIDxnIGlkPSJjbG91ZCI+CiAgICA8cGF0aCBmaWxsPSIjZTRmOWZmIiBkPSJNMyA4OFEtOSAzNiA0MyA0MkM1Mi0xNSAxMzktMTUgMTQ5IDQxUTE5NSAyMCAyMDUgNjdRMjQxIDYyIDI0NSA5MVExMDggMTA4IDMgODhaIi8+CiAgICA8cGF0aCBmaWxsPSJ3aGl0ZSIgZD0iTTAgNzhRLTUgMzYgNDMgMzlDNTItMjAgMTM5LTIwIDE1MCAzOVExOTQgMTggMjA1IDY1UTIzMSA1OCAyNDUgODdDMjA4IDg2IDE5NCA5MiAxNTkgODJDMTAzIDExMSA3MCA3MSAwIDc4WiIvPgogIDwvZz4KICA8ZyBpZD0idHJlZSI+PHBhdGggZD0iTTAgNlYtODJNMC0xM0wtMTgtMzFNMC0zMEwxNS00NiIgc3Ryb2tlPSIjYWY4NTVlIiBzdHJva2Utd2lkdGg9IjEwIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBmaWxsPSIjNDBjOTk4IiBkPSJNLTM2LTQ1Qy01NC03Mi0zMS0xMzUtMy0xMzdTNDItODcgNDAtNjVRMzgtMTkgNC0yMlEtMjQtMTktMzYtNDUiLz48cGF0aCBmaWxsPSIjN2JkZjg3IiBkPSJNLTM4LTUzQy01MC05Ni0yMS0xNDItMi0xMzdRMjAtMTM2IDI3LTEwNUMzNi01NS0xMS0yMC0zOC01MyIvPjxlbGxpcHNlIGZpbGw9IiNiMGVlOTEiIGN4PSItMjIiIGN5PSItOTYiIHJ4PSI3IiByeT0iMTUiIHRyYW5zZm9ybT0icm90YXRlKDIzIC0yMiAtOTYpIi8+PC9nPgogIDxnIGlkPSJ0dWZ0IiBmaWxsPSIjNjdjOTUwIj48cGF0aCBkPSJNMCAwUS0yNy0yMCAtNS05US0zLTMyIDQtOVEyNS0yMyA5IDBaIi8+PC9nPgogIDxnIGlkPSJzaHJ1YnMiPgogICAgPHBhdGggZmlsbD0idXJsKCNidXNoKSIgZD0iTS0xNiAxNVYtMTMwUTMwLTE1MSA0Ni0xMDVDNTktMTE3IDk1LTExMyA5Ni04MEMxMzUtOTIgMTU1LTY5IDE1NS00OFEyMTAtNTUgMjE0IDE1WiIvPgogICAgPHBhdGggZmlsbD0iI2FjZmE4MCIgZD0iTS02LTExOFEyMC0xMzYgNDMtOTdRODUtMTE1IDk0LTYzUTExNy04OCAxNDgtNjNRMTI3LTkxIDk3LTgxUTkwLTEyMyA0Ny0xMDZRMzAtMTUxLTYtMTMzIi8+CiAgICA8cGF0aCBmaWxsPSIjMzFhZTg1IiBvcGFjaXR5PSIuNjUiIGQ9Ik0wLTUzUTMxLTgzIDYzLTM5UTEwOC02MiAxMzItMjVRMTY0LTQyIDE5MSAwSDAiLz4KICA8L2c+CiAgPGcgaWQ9ImZsb3dlciI+PHBhdGggc3Ryb2tlPSIjMzE5ZjY5IiBzdHJva2Utd2lkdGg9IjUiIGQ9Ik0wIDFWNDIiLz48cGF0aCBmaWxsPSIjMmNiYzc0IiBkPSJNMCAzM1EtMjUgMzItMjEgMTVRLTYgMTUgMCAzM00wIDM4UTEgMjAgMjQgMjBRMjAgMzkgMCAzOCIvPgogICAgPHBhdGggZmlsbD0iI2ZmZiIgZD0iTS03LTlDLTEwLTM0IDEzLTMxIDgtMTBDMjktMjAgMzQgMiAxMyAzQzI5IDIxIDkgMzAgMSAxMUMtOSAzMS0yNyAxOS0xMiAzQy0zNy0xLTI0LTIxLTctOSIvPjxjaXJjbGUgcj0iOSIgZmlsbD0iI2ZmYmEyMyIvPjxjaXJjbGUgY3k9Ii0yIiByPSI3IiBmaWxsPSIjZmZkZjQyIi8+CiAgPC9nPgogIDxwYXRoIGlkPSJzaGluZSIgZmlsbD0iI2ZmZiIgZD0iTTAtMTdRMi0yIDE0IDBRMiAyIDAgMTdRLTIgMi0xNCAwUS0yLTIgMC0xN1oiLz4KPC9kZWZzPgo8cGF0aCBmaWxsPSJ1cmwoI3NreSkiIGQ9Ik0wIDBIMTYwMFY5NTBIMFoiLz4KPGcgb3BhY2l0eT0iLjg2Ij4KICA8dXNlIGhyZWY9IiNjbG91ZCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTU4IDE0OSkgc2NhbGUoMS4zMikiLz4KICA8dXNlIGhyZWY9IiNjbG91ZCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzY0IDc2KSBzY2FsZSguNDgpIi8+CiAgPHVzZSBocmVmPSIjY2xvdWQiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEyODAgMTg4KSBzY2FsZSgxLjYpIi8+CiAgPHVzZSBocmVmPSIjY2xvdWQiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEwNzYgMTI1KSBzY2FsZSguNSkiLz4KICA8dXNlIGhyZWY9IiNjbG91ZCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTk0IDM3Mikgc2NhbGUoLjU1KSIvPgo8L2c+CjxnIG9wYWNpdHk9Ii45NSI+CiAgPHVzZSBocmVmPSIjc2hpbmUiIHg9IjI4OCIgeT0iMTc0Ii8+PHVzZSBocmVmPSIjc2hpbmUiIHg9IjEyMTkiIHk9IjIzNyIvPgogIDx1c2UgaHJlZj0iI3NoaW5lIiB4PSIxMTQiIHk9IjM3NyIvPjx1c2UgaHJlZj0iI3NoaW5lIiB4PSIxNDY0IiB5PSI0MzYiLz4KICA8dXNlIGhyZWY9IiNzaGluZSIgeD0iMTAzNiIgeT0iNjAiLz48dXNlIGhyZWY9IiNzaGluZSIgeD0iMzM1IiB5PSI1MTEiLz4KICA8ZyBmaWxsPSJ3aGl0ZSI+PGNpcmNsZSBjeD0iMzE1IiBjeT0iMTQ1IiByPSI1Ii8+PGNpcmNsZSBjeD0iMTkzIiBjeT0iMzI1IiByPSI3Ii8+PGNpcmNsZSBjeD0iMTI1MCIgY3k9IjI1MSIgcj0iNiIvPjxjaXJjbGUgY3g9IjE0OTQiIGN5PSI0MTUiIHI9IjUiLz48Y2lyY2xlIGN4PSIxMTkyIiBjeT0iOTkiIHI9IjYiLz48Y2lyY2xlIGN4PSI1ODQiIGN5PSI3NSIgcj0iNCIvPjwvZz4KPC9nPgo8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0OTQgMTA3KSBzY2FsZSguNzApIj4KPHBhdGggZD0iTTE1OTMgMzkwQzE0NzEgMzg0IDEzOTkgNDg0IDEzNDQgNDM5QzEyOTEgMzk0IDEzODYgMzYxIDEzNzEgNDE5UzEyNTAgNDg0IDEyNjMgMzczIiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1kYXNoYXJyYXk9IjEwIDEyIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTIxMSAzMjIpIHJvdGF0ZSg4KSI+PHBhdGggZD0iTTAgMEwxMTIgN0w3OCAzNUw4MyA2M0w1NyA0NEwzMyA2MVoiIGZpbGw9IiM4YWJiZWMiLz48cGF0aCBmaWxsPSJ3aGl0ZSIgZD0iTTAgMEwxMTIgN0w3NSAzMlpNMCAwTDU3IDQ0TDMzIDYxWiIvPjxwYXRoIGZpbGw9IiNkZmY2ZmYiIGQ9Ik0wIDBMNzUgMzJMODMgNjNMNTcgNDRaIi8+PC9nPgo8L2c+CjxwYXRoIGZpbGw9IiNmN2ZlZmYiIGQ9Ik0wIDQ1N1E3NiA0MjUgMTI0IDUwM1EyMDIgNDYzIDIzNCA1NTBRMzU1IDUwMSA0MTIgNTk2TDEwOTAgNjIyUTExOTkgNTA0IDEzNDggNTYxUTEzNjQgNDk0IDE0MzUgNTA5UTE1MDAgNDMwIDE2MDAgNDg1VjkwMEgwWiIvPgo8cGF0aCBmaWxsPSIjYWNlYmQzIiBkPSJNMCA1NjZRODggNDkxIDE2OSA1NzFRMjA4IDU4MyAyNDMgNTUyUTM3MyA0NzAgNTc1IDcyOUw5OTMgNzMwUTEyNDYgNDc1IDEzNDkgNTcxUTE0MTAgNjA0IDE0NTMgNTczUTE1MzAgNTE5IDE2MDAgNTgzVjgyMkgwIi8+CjxwYXRoIGZpbGw9IiM3ZmRjYmQiIGQ9Ik0wIDYzNFExNzAgNTQxIDMyNSA2MzFRNDIyIDU4MSA1NDUgNjY2TDExMDkgNjk0UTEzMDEgNTM2IDE0MzIgNjI3UTE1MjAgNTUyIDE2MDAgNTc3Vjc5N0gwIi8+CjxwYXRoIGZpbGw9IiNjOWY3OGEiIGQ9Ik0wIDYxM1EyMDAgNTUwIDY2MyA3NDRMMTAxMCA3MTdRMTQ1NiA1MDggMTYwMCA2MjNWOTAwSDAiLz4KPHBhdGggZmlsbD0idXJsKCNncmFzcykiIGQ9Ik0wIDYzMFEyMjMgNTY2IDY5MiA3NzVMOTkwIDc0NFExNDI4IDU0MCAxNjAwIDY0MFY5NTBIMCIvPgo8dXNlIGhyZWY9IiN0cmVlIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSg4NCA2NTgpIHNjYWxlKDEuMTQpIi8+PHVzZSBocmVmPSIjdHJlZSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTU3IDY0MSkgc2NhbGUoLjY4KSIvPgo8dXNlIGhyZWY9IiN0cmVlIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNTEzIDY0Mikgc2NhbGUoLjkpIi8+PHVzZSBocmVmPSIjdHJlZSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTI2NiA2ODYpIHNjYWxlKC41NikiLz4KPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTQxNCA2NDUpIHNjYWxlKC45MSkgcm90YXRlKC00KSI+CiAgPHBhdGggZmlsbD0iI2ZmZTM5YSIgZD0iTS03OS01MEg4M1YwSC03OVoiLz48cGF0aCBmaWxsPSIjZjU4NjU5IiBkPSJNLTk4LTQ0TC03NS04NUg3Mkw5OS00NFoiLz4KICA8cGF0aCBmaWxsPSIjZmZmOWQ5IiBkPSJNLTM3IDJWLTcwTDAtMTA5TDM3LTcwVjJaIi8+PHBhdGggc3Ryb2tlPSIjOTc2ZDUyIiBzdHJva2Utd2lkdGg9IjQiIGQ9Ik0wLTk5Vi0xNDUiLz48cGF0aCBmaWxsPSIjZmY2YjYxIiBkPSJNMC0xNDVMMzctMTMyTDAtMTIwWiIvPgogIDxwYXRoIGQ9Ik0tNDgtNjNMMC0xMTBMNDgtNjMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmNjk0ZCIgc3Ryb2tlLXdpZHRoPSIxMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPGNpcmNsZSBjeT0iLTYyIiByPSIxNyIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjZGY5YjU3IiBzdHJva2Utd2lkdGg9IjQiLz48cGF0aCBzdHJva2U9IiM5Njc2NTMiIHN0cm9rZS13aWR0aD0iMyIgZmlsbD0ibm9uZSIgZD0iTTAtNzNWLTYyTDktNTgiLz4KICA8cGF0aCBmaWxsPSIjOWQ3MDU3IiBkPSJNLTE0IDBWLTE5QTE0IDE0IDAgMCAxIDE0LTE5VjAiLz48cGF0aCBzdHJva2U9IiM3MWNmZTAiIHN0cm9rZS13aWR0aD0iMjEiIGQ9Ik0tNTgtMzNWLTExTTU4LTMzVi0xMSIvPgo8L2c+CjxwYXRoIGZpbGw9InVybCgjbmVhcikiIGQ9Ik0wIDczNFEyMjEgNjU4IDU1MSA3MzZUMTEyMiA3MzRUMTYwMCA2OTFWOTUwSDAiLz4KPHBhdGggZmlsbD0iI2UwZmE4NiIgZD0iTTAgNzM0UTIyMSA2NTggNTUxIDczNlQxMTIyIDczNFQxNjAwIDY5MVY3MTJRMTQzNSA2NTQgMTEyMiA3NTRUNTUxIDc1NVQwIDc3NloiLz4KPHBhdGggZmlsbD0iIzk2ZTg2OSIgZD0iTTAgODkxUTI1OSA3OTkgNTIyIDg3NFE5MzAgOTkwIDEyNDEgODQxUTE0NDcgNzYxIDE2MDAgNzg4Vjk1MEgwIi8+CjxnIG9wYWNpdHk9Ii42OSI+CiAgPHVzZSBocmVmPSIjdHVmdCIgeD0iMzA2IiB5PSI3ODYiLz48dXNlIGhyZWY9IiN0dWZ0IiB4PSIxNzAiIHk9Ijg1MyIvPjx1c2UgaHJlZj0iI3R1ZnQiIHg9IjEzNzIiIHk9Ijc2MSIvPjx1c2UgaHJlZj0iI3R1ZnQiIHg9IjExMjQiIHk9Ijg5NSIvPjx1c2UgaHJlZj0iI3R1ZnQiIHg9IjQ0NiIgeT0iOTE2Ii8+PHVzZSBocmVmPSIjdHVmdCIgeD0iMTQ4MCIgeT0iODEwIi8+PHVzZSBocmVmPSIjdHVmdCIgeD0iMTA3IiB5PSI3MTMiLz4KPC9nPgo8dXNlIGhyZWY9IiNzaHJ1YnMiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAgOTUwKSBzY2FsZSgxLjUyKSIvPjx1c2UgaHJlZj0iI3NocnVicyIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTYwMCA5NTApIHNjYWxlKC0xLjczIDEuNikiLz4KPHVzZSBocmVmPSIjZmxvd2VyIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSg4NSA4ODIpIHJvdGF0ZSgtMTIpIHNjYWxlKDEuNCkiLz48dXNlIGhyZWY9IiNmbG93ZXIiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE2OCA5MDQpIHJvdGF0ZSgyMikgc2NhbGUoLjg1KSIvPgo8dXNlIGhyZWY9IiNmbG93ZXIiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE1MTAgODgzKSByb3RhdGUoMTQpIHNjYWxlKDEuNSkiLz48dXNlIGhyZWY9IiNmbG93ZXIiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE0MTAgOTAwKSByb3RhdGUoLTE4KSIvPgo8dXNlIGhyZWY9IiNmbG93ZXIiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI1OCA2ODcpIHNjYWxlKC41KSIvPjx1c2UgaHJlZj0iI2Zsb3dlciIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTI1OCA3OTkpIHNjYWxlKC42MSkiLz4KPHVzZSBocmVmPSIjZmxvd2VyIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzOTEgODI3KSBzY2FsZSguNjMpIi8+PHVzZSBocmVmPSIjZmxvd2VyIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNTQ0IDY4Mikgc2NhbGUoLjU1KSIvPgo8ZyBpZD0ibmFycm93Ij4KICA8dXNlIGhyZWY9IiNjbG91ZCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDYwIDExMykgc2NhbGUoLjcpIi8+CiAgPHVzZSBocmVmPSIjY2xvdWQiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDk2NiAxMDMpIHNjYWxlKC42NikiLz4KICA8dXNlIGhyZWY9IiNzaGluZSIgeD0iNjc1IiB5PSIxMDgiLz48dXNlIGhyZWY9IiNzaGluZSIgeD0iOTM2IiB5PSIxNDciLz4KICA8dXNlIGhyZWY9IiNmbG93ZXIiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDYwMSA4OTcpIHJvdGF0ZSgtMTIpIi8+CiAgPHVzZSBocmVmPSIjZmxvd2VyIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSg2NDkgOTExKSByb3RhdGUoMTIpIHNjYWxlKC42NykiLz4KICA8dXNlIGhyZWY9IiNmbG93ZXIiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDk5MSA4ODgpIHJvdGF0ZSgxNikgc2NhbGUoLjk2KSIvPgogIDx1c2UgaHJlZj0iI3R1ZnQiIHg9IjkwNCIgeT0iOTIzIi8+CjwvZz4KPC9zdmc+Cg==) center / 100% 100% no-repeat; z-index: -1; }
+button, dialog { color: inherit; font: inherit; border: none; padding: 0; }
+button { cursor: pointer; user-select: none; touch-action: manipulation; -webkit-tap-highlight-color: transparent; background: none; transition: transform .14s, box-shadow .14s; }
+button:disabled { cursor: default; }
+button:focus-visible { outline: 4px solid #9542ec; outline-offset: 5px; }
+button:not(:disabled):active { transform: translateY(.32rem) scale(.98); }
+svg { display: block; width: 100%; height: 100%; pointer-events: none; }
+header, .brand, .tools, .pill, .primary, .links, h2, .stats, .stats span { display: flex; align-items: center; justify-content: center; }
+header { justify-content: space-between; position: absolute; top: 2.7rem; left: 3.1%; right: 3.1%; z-index: 2; pointer-events: none; }
+header > * { pointer-events: auto; }
+.brand { font-size: clamp(20px,2.65rem,34px); font-weight: 950; letter-spacing: .04em; color: #1a4473; text-shadow: 0 2px #ffffffbf; gap: .32em; }
+.brand span { width: 1.72em; height: 1.72em; }
+.tools { gap: 1.4rem; }
+.pill { height: max(44px,4.85rem); background: #fffffff5; box-shadow: 0 .38rem #56b3e2a6, 0 .6rem 1.3rem #287eb722; border-radius: 8rem; padding: 0 1.8rem; font-size: max(16px,1.82rem); font-weight: 800; gap: .6rem; }
+.pill span { width: 1.28em; height: 1.28em; color: #2584e6; }
+#sound { width: max(44px,4.85rem); padding: 1.1rem; color: #2380de; }
+main { display: grid; place-items: center; min-height: 100vh; min-height: 100dvh; padding: 2rem 0 4rem; }
+footer { position: absolute; bottom: 1rem; width: 100%; text-align: center; color: #235258; font: 600 clamp(12px,1.55rem,18px)/1.1 Arial,sans-serif; text-shadow: 0 1px 2px white; }
+section { text-align: center; }
+#home { width: min(83rem,92vw); }
+h1 { margin: 0 auto 1.5rem; width: 55rem; max-width: 95%; }
+h1 img { display: block; width: 100%; }
+h2 { margin: 0; font-size: 2.7rem; line-height: 1.4; font-weight: 900; letter-spacing: .05em; }
+#home h2 { gap: 1.3rem; margin: 0 0 1.65rem; text-shadow: 0 .2rem white; }
+#home h2::before, #home h2::after { content: ""; width: 6.1rem; height: 1rem; background: radial-gradient(circle at calc(100% - .5rem), #4998cf 0 .42rem, transparent .46rem), linear-gradient(90deg,transparent,#58abe0) left center / 90% .27rem no-repeat; }
+#home h2::after { transform: scaleX(-1); }
+.choices { display: grid; grid-template-columns: repeat(3,1fr); gap: 2.35rem; }
+#modes { margin-bottom: 3.25rem; }
+.choice {
+  --accent: #238afb;
+  border: .46rem solid white;
+  position: relative;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  border-radius: 2.7rem; background: white;
+  box-shadow: 0 .65rem 0 #6ea8cb59, 0 1.1rem 1.7rem #316a9a24;
+}
+.choice[aria-pressed=true] {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 .32rem white, 0 .73rem 0 color-mix(in srgb,var(--accent) 68%,#135177), 0 1.3rem 1.6rem #215e9329;
+}
+.tick { display: none; position: absolute; right: .98rem; top: .98rem; background: var(--accent); width: 3.1rem; height: 3.1rem; padding: .41rem; color: white; border-radius: 50%; box-shadow: 0 0 0 .25rem white; }
+[aria-pressed=true] .tick { display: block; }
+#modes .choice { height: 18.6rem; padding-bottom: .55rem; }
+.sprout { --accent:#12bd73; background: linear-gradient(155deg,#f3fff3,#caffd9); color: #078859; }
+.watch { --accent:#ff9b26; background: linear-gradient(155deg,#fffaf0,#ffe7b2); color:#d96c11; }
+.lives { --accent:#a365ef; background: linear-gradient(155deg,#fdf8ff,#ead8ff); color:#8845ce; }
+#modes .choice > svg { width: 9.1rem; height: 9.1rem; margin-bottom: .45rem; filter: drop-shadow(0 .36rem .02rem #99490e18); }
+.choice b { font-size: 2.75rem; font-weight: 900; letter-spacing: .035em; line-height: 1.36; }
+.choice small { font-size: max(14px,1.7rem); font-weight: 600; color: #46617a; margin-top: .44rem; }
+.preview { display: flex; align-items: center; justify-content: center; width: 100%; height: 9.55rem; overflow: hidden; position: relative; border-radius: 1.88rem 1.88rem 0 0; }
+.primary {
+  margin: 4.1rem auto 0; position: relative; gap: 1.15rem;
+  width: 33rem; height: 7.55rem; border-radius: 8rem;
+  color: #703809; font-size: 3.25rem; font-weight: 950; letter-spacing: .07em;
+  background: linear-gradient(#fff67d 0%,#ffdf37 36%,#ffc41c 99%);
+  border: .43rem solid #fff; text-shadow: 0 .18rem #fff69d;
+  box-shadow: inset 0 .33rem #fffca0, inset 0 -.33rem #ffa11a, 0 .68rem #e67c12, 0 1.27rem 1.45rem #97641644;
+}
+.primary span { width: 2.9rem; height: 2.9rem; }
+@media (hover: hover) {
+  button:not(:disabled):hover { transform: translateY(-.32rem); filter: brightness(1.03); }
+  #modes button:hover > svg { animation: hop .48s ease; }
+}
+@keyframes hop { 50% { transform: translateY(-.65rem) rotate(7deg); } }
+
+#game { width: min(58rem,94vw); }
+.stats { justify-content: space-between; background: #ffffffed; border-radius: 5rem; padding: 1rem 2.1rem; font-weight: 800; font-size: 2rem; box-shadow: 0 .4rem #469cd33d; }
+.stats span { gap: .38rem; }
+.stats svg { width: 3rem; height: 3rem; }
+.urgent { color: #de354c; }
+#instruction { margin: 2rem 0 1rem; font-size: 3rem; }
+.track { width: 60%; height: .9rem; margin: auto; border-radius: 1rem; background: #ffffff8a; overflow: hidden; }
+#timer { width: 100%; height: 100%; background: #128bff; transform-origin: left; border-radius: inherit; }
+#board {
+  margin: 2.3rem auto; width: min(48rem,90vw); aspect-ratio: 1;
+  display: grid; grid-template-columns: repeat(var(--side),1fr); gap: 1.3rem; padding: 2rem;
+  background: #f4fcff; border: .52rem solid white; border-radius: 3.3rem;
+  box-shadow: 0 .72rem #5894b854,0 1.6rem 3rem #215c9829;
+}
+[data-mark="wrong"] { --mark: #ea364d; }
+[data-mark="right"] { --mark: #009a57; }
+[data-mark="miss"] { --mark: #ffb400; }
+#hint { font-size: 2.1rem; font-weight: 800; min-height: 3.2rem; text-shadow: 0 1px white; }
+#game[data-result="right"] { --outcome: #078356; }
+#game[data-result="wrong"] { --outcome: #c52443; }
+#game[data-result] #instruction { color: var(--outcome); text-shadow: 0 2px white; }
+#game[data-result] #timer { background: var(--outcome); }
+#game[data-result] #board { border-color: var(--outcome); }
+#game[data-result="right"] #hint { color: #065e42; }
+.bad, .missed { background: #fff; padding: .3rem 1rem; border-radius: 2rem; }
+.bad { color: #cb1839; }
+.missed { color: #a36600; }
+#game .primary, .paper .primary { margin-top: 1.65rem; height: 6.6rem; width: 24rem; font-size: 2.8rem; }
+.confetti { position: absolute; pointer-events: none; left: calc(50% - 1.7rem); top: 48%; width: 3.4rem; height: 3.4rem; animation: burst .76s ease-out both; }
+@keyframes burst { from { transform: scale(.3); } to { transform: translate(var(--x),var(--y)) rotate(230deg); opacity: 0; } }
+.paper { width: min(53rem,90vw); padding: 3.8rem; border-radius: 3.6rem; background: #fffeff; box-shadow: 0 .8rem #add8e9,0 2rem 6rem #16377638; font-size: max(16px,2rem); }
+.paper::backdrop { background: #0e335a70; }
+.paper p { margin: 1.5rem 0; line-height: 1.65; }
+.paper h2 { font-size: 3.4rem; }
+.paper b { color: #1478d3; }
+#result [data-icon] { width: 13rem; margin: auto; animation: hop .6s; }
+#total { display: block; font-size: 5.5rem; color: #187ee9; font-weight: 950; }
+#best { color: #ad5a00; background: #fff4cd; display: inline-block; padding: .5rem 2.6rem; border-radius: 3rem; margin-top: 0; font-weight: 800; }
+.links { gap: 3rem; margin-top: 3.4rem; }
+.links button { color: #2867ad; font-weight: 800; min-height: 44px; }
+
+@media (max-aspect-ratio: 6/5) {
+  .scenery { background-size: 134vh 100%; }
+  :root { font-size: min(1.1vw,1.03vh); }
+  main { padding-top: 9.5rem; }
+}
+@media (max-aspect-ratio: 9/10) {
+  :root { font-size: min(1.14vw,.94vh,13px); }
+  .scenery { background-image: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAwIDk1MCIgcHJlc2VydmVBc3BlY3RSYXRpbz0ibm9uZSI+CjxzdHlsZT4KICAjbmFycm93IHsgZGlzcGxheTogbm9uZSB9CiAgI25hcnJvdzp0YXJnZXQgeyBkaXNwbGF5OiBpbmxpbmUgfQo8L3N0eWxlPgo8ZGVmcz4KICA8bGluZWFyR3JhZGllbnQgaWQ9InNreSIgeDI9IjAiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjODRkOWZmIi8+PHN0b3Agb2Zmc2V0PSIuNTYiIHN0b3AtY29sb3I9IiNkN2Y2ZmYiLz48c3RvcCBvZmZzZXQ9Ii44MyIgc3RvcC1jb2xvcj0iI2ZmZmRkYiIvPjwvbGluZWFyR3JhZGllbnQ+CiAgPGxpbmVhckdyYWRpZW50IGlkPSJncmFzcyIgeDI9IjAiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjYmJlZDY1Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNmVkNzc1Ii8+PC9saW5lYXJHcmFkaWVudD4KICA8bGluZWFyR3JhZGllbnQgaWQ9Im5lYXIiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2QyZjc3OSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2E0ZTc2NCIvPjwvbGluZWFyR3JhZGllbnQ+CiAgPGxpbmVhckdyYWRpZW50IGlkPSJidXNoIiB4Mj0iMCIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiM3ZGU3OGIiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMyN2I2OGIiLz48L2xpbmVhckdyYWRpZW50PgogIDxnIGlkPSJjbG91ZCI+CiAgICA8cGF0aCBmaWxsPSIjZTRmOWZmIiBkPSJNMyA4OFEtOSAzNiA0MyA0MkM1Mi0xNSAxMzktMTUgMTQ5IDQxUTE5NSAyMCAyMDUgNjdRMjQxIDYyIDI0NSA5MVExMDggMTA4IDMgODhaIi8+CiAgICA8cGF0aCBmaWxsPSJ3aGl0ZSIgZD0iTTAgNzhRLTUgMzYgNDMgMzlDNTItMjAgMTM5LTIwIDE1MCAzOVExOTQgMTggMjA1IDY1UTIzMSA1OCAyNDUgODdDMjA4IDg2IDE5NCA5MiAxNTkgODJDMTAzIDExMSA3MCA3MSAwIDc4WiIvPgogIDwvZz4KICA8ZyBpZD0idHJlZSI+PHBhdGggZD0iTTAgNlYtODJNMC0xM0wtMTgtMzFNMC0zMEwxNS00NiIgc3Ryb2tlPSIjYWY4NTVlIiBzdHJva2Utd2lkdGg9IjEwIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBmaWxsPSIjNDBjOTk4IiBkPSJNLTM2LTQ1Qy01NC03Mi0zMS0xMzUtMy0xMzdTNDItODcgNDAtNjVRMzgtMTkgNC0yMlEtMjQtMTktMzYtNDUiLz48cGF0aCBmaWxsPSIjN2JkZjg3IiBkPSJNLTM4LTUzQy01MC05Ni0yMS0xNDItMi0xMzdRMjAtMTM2IDI3LTEwNUMzNi01NS0xMS0yMC0zOC01MyIvPjxlbGxpcHNlIGZpbGw9IiNiMGVlOTEiIGN4PSItMjIiIGN5PSItOTYiIHJ4PSI3IiByeT0iMTUiIHRyYW5zZm9ybT0icm90YXRlKDIzIC0yMiAtOTYpIi8+PC9nPgogIDxnIGlkPSJ0dWZ0IiBmaWxsPSIjNjdjOTUwIj48cGF0aCBkPSJNMCAwUS0yNy0yMCAtNS05US0zLTMyIDQtOVEyNS0yMyA5IDBaIi8+PC9nPgogIDxnIGlkPSJzaHJ1YnMiPgogICAgPHBhdGggZmlsbD0idXJsKCNidXNoKSIgZD0iTS0xNiAxNVYtMTMwUTMwLTE1MSA0Ni0xMDVDNTktMTE3IDk1LTExMyA5Ni04MEMxMzUtOTIgMTU1LTY5IDE1NS00OFEyMTAtNTUgMjE0IDE1WiIvPgogICAgPHBhdGggZmlsbD0iI2FjZmE4MCIgZD0iTS02LTExOFEyMC0xMzYgNDMtOTdRODUtMTE1IDk0LTYzUTExNy04OCAxNDgtNjNRMTI3LTkxIDk3LTgxUTkwLTEyMyA0Ny0xMDZRMzAtMTUxLTYtMTMzIi8+CiAgICA8cGF0aCBmaWxsPSIjMzFhZTg1IiBvcGFjaXR5PSIuNjUiIGQ9Ik0wLTUzUTMxLTgzIDYzLTM5UTEwOC02MiAxMzItMjVRMTY0LTQyIDE5MSAwSDAiLz4KICA8L2c+CiAgPGcgaWQ9ImZsb3dlciI+PHBhdGggc3Ryb2tlPSIjMzE5ZjY5IiBzdHJva2Utd2lkdGg9IjUiIGQ9Ik0wIDFWNDIiLz48cGF0aCBmaWxsPSIjMmNiYzc0IiBkPSJNMCAzM1EtMjUgMzItMjEgMTVRLTYgMTUgMCAzM00wIDM4UTEgMjAgMjQgMjBRMjAgMzkgMCAzOCIvPgogICAgPHBhdGggZmlsbD0iI2ZmZiIgZD0iTS03LTlDLTEwLTM0IDEzLTMxIDgtMTBDMjktMjAgMzQgMiAxMyAzQzI5IDIxIDkgMzAgMSAxMUMtOSAzMS0yNyAxOS0xMiAzQy0zNy0xLTI0LTIxLTctOSIvPjxjaXJjbGUgcj0iOSIgZmlsbD0iI2ZmYmEyMyIvPjxjaXJjbGUgY3k9Ii0yIiByPSI3IiBmaWxsPSIjZmZkZjQyIi8+CiAgPC9nPgogIDxwYXRoIGlkPSJzaGluZSIgZmlsbD0iI2ZmZiIgZD0iTTAtMTdRMi0yIDE0IDBRMiAyIDAgMTdRLTIgMi0xNCAwUS0yLTIgMC0xN1oiLz4KPC9kZWZzPgo8cGF0aCBmaWxsPSJ1cmwoI3NreSkiIGQ9Ik0wIDBIMTYwMFY5NTBIMFoiLz4KPGcgb3BhY2l0eT0iLjg2Ij4KICA8dXNlIGhyZWY9IiNjbG91ZCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTU4IDE0OSkgc2NhbGUoMS4zMikiLz4KICA8dXNlIGhyZWY9IiNjbG91ZCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzY0IDc2KSBzY2FsZSguNDgpIi8+CiAgPHVzZSBocmVmPSIjY2xvdWQiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEyODAgMTg4KSBzY2FsZSgxLjYpIi8+CiAgPHVzZSBocmVmPSIjY2xvdWQiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEwNzYgMTI1KSBzY2FsZSguNSkiLz4KICA8dXNlIGhyZWY9IiNjbG91ZCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTk0IDM3Mikgc2NhbGUoLjU1KSIvPgo8L2c+CjxnIG9wYWNpdHk9Ii45NSI+CiAgPHVzZSBocmVmPSIjc2hpbmUiIHg9IjI4OCIgeT0iMTc0Ii8+PHVzZSBocmVmPSIjc2hpbmUiIHg9IjEyMTkiIHk9IjIzNyIvPgogIDx1c2UgaHJlZj0iI3NoaW5lIiB4PSIxMTQiIHk9IjM3NyIvPjx1c2UgaHJlZj0iI3NoaW5lIiB4PSIxNDY0IiB5PSI0MzYiLz4KICA8dXNlIGhyZWY9IiNzaGluZSIgeD0iMTAzNiIgeT0iNjAiLz48dXNlIGhyZWY9IiNzaGluZSIgeD0iMzM1IiB5PSI1MTEiLz4KICA8ZyBmaWxsPSJ3aGl0ZSI+PGNpcmNsZSBjeD0iMzE1IiBjeT0iMTQ1IiByPSI1Ii8+PGNpcmNsZSBjeD0iMTkzIiBjeT0iMzI1IiByPSI3Ii8+PGNpcmNsZSBjeD0iMTI1MCIgY3k9IjI1MSIgcj0iNiIvPjxjaXJjbGUgY3g9IjE0OTQiIGN5PSI0MTUiIHI9IjUiLz48Y2lyY2xlIGN4PSIxMTkyIiBjeT0iOTkiIHI9IjYiLz48Y2lyY2xlIGN4PSI1ODQiIGN5PSI3NSIgcj0iNCIvPjwvZz4KPC9nPgo8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0OTQgMTA3KSBzY2FsZSguNzApIj4KPHBhdGggZD0iTTE1OTMgMzkwQzE0NzEgMzg0IDEzOTkgNDg0IDEzNDQgNDM5QzEyOTEgMzk0IDEzODYgMzYxIDEzNzEgNDE5UzEyNTAgNDg0IDEyNjMgMzczIiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1kYXNoYXJyYXk9IjEwIDEyIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTIxMSAzMjIpIHJvdGF0ZSg4KSI+PHBhdGggZD0iTTAgMEwxMTIgN0w3OCAzNUw4MyA2M0w1NyA0NEwzMyA2MVoiIGZpbGw9IiM4YWJiZWMiLz48cGF0aCBmaWxsPSJ3aGl0ZSIgZD0iTTAgMEwxMTIgN0w3NSAzMlpNMCAwTDU3IDQ0TDMzIDYxWiIvPjxwYXRoIGZpbGw9IiNkZmY2ZmYiIGQ9Ik0wIDBMNzUgMzJMODMgNjNMNTcgNDRaIi8+PC9nPgo8L2c+CjxwYXRoIGZpbGw9IiNmN2ZlZmYiIGQ9Ik0wIDQ1N1E3NiA0MjUgMTI0IDUwM1EyMDIgNDYzIDIzNCA1NTBRMzU1IDUwMSA0MTIgNTk2TDEwOTAgNjIyUTExOTkgNTA0IDEzNDggNTYxUTEzNjQgNDk0IDE0MzUgNTA5UTE1MDAgNDMwIDE2MDAgNDg1VjkwMEgwWiIvPgo8cGF0aCBmaWxsPSIjYWNlYmQzIiBkPSJNMCA1NjZRODggNDkxIDE2OSA1NzFRMjA4IDU4MyAyNDMgNTUyUTM3MyA0NzAgNTc1IDcyOUw5OTMgNzMwUTEyNDYgNDc1IDEzNDkgNTcxUTE0MTAgNjA0IDE0NTMgNTczUTE1MzAgNTE5IDE2MDAgNTgzVjgyMkgwIi8+CjxwYXRoIGZpbGw9IiM3ZmRjYmQiIGQ9Ik0wIDYzNFExNzAgNTQxIDMyNSA2MzFRNDIyIDU4MSA1NDUgNjY2TDExMDkgNjk0UTEzMDEgNTM2IDE0MzIgNjI3UTE1MjAgNTUyIDE2MDAgNTc3Vjc5N0gwIi8+CjxwYXRoIGZpbGw9IiNjOWY3OGEiIGQ9Ik0wIDYxM1EyMDAgNTUwIDY2MyA3NDRMMTAxMCA3MTdRMTQ1NiA1MDggMTYwMCA2MjNWOTAwSDAiLz4KPHBhdGggZmlsbD0idXJsKCNncmFzcykiIGQ9Ik0wIDYzMFEyMjMgNTY2IDY5MiA3NzVMOTkwIDc0NFExNDI4IDU0MCAxNjAwIDY0MFY5NTBIMCIvPgo8dXNlIGhyZWY9IiN0cmVlIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSg4NCA2NTgpIHNjYWxlKDEuMTQpIi8+PHVzZSBocmVmPSIjdHJlZSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTU3IDY0MSkgc2NhbGUoLjY4KSIvPgo8dXNlIGhyZWY9IiN0cmVlIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNTEzIDY0Mikgc2NhbGUoLjkpIi8+PHVzZSBocmVmPSIjdHJlZSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTI2NiA2ODYpIHNjYWxlKC41NikiLz4KPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTQxNCA2NDUpIHNjYWxlKC45MSkgcm90YXRlKC00KSI+CiAgPHBhdGggZmlsbD0iI2ZmZTM5YSIgZD0iTS03OS01MEg4M1YwSC03OVoiLz48cGF0aCBmaWxsPSIjZjU4NjU5IiBkPSJNLTk4LTQ0TC03NS04NUg3Mkw5OS00NFoiLz4KICA8cGF0aCBmaWxsPSIjZmZmOWQ5IiBkPSJNLTM3IDJWLTcwTDAtMTA5TDM3LTcwVjJaIi8+PHBhdGggc3Ryb2tlPSIjOTc2ZDUyIiBzdHJva2Utd2lkdGg9IjQiIGQ9Ik0wLTk5Vi0xNDUiLz48cGF0aCBmaWxsPSIjZmY2YjYxIiBkPSJNMC0xNDVMMzctMTMyTDAtMTIwWiIvPgogIDxwYXRoIGQ9Ik0tNDgtNjNMMC0xMTBMNDgtNjMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmNjk0ZCIgc3Ryb2tlLXdpZHRoPSIxMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPGNpcmNsZSBjeT0iLTYyIiByPSIxNyIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjZGY5YjU3IiBzdHJva2Utd2lkdGg9IjQiLz48cGF0aCBzdHJva2U9IiM5Njc2NTMiIHN0cm9rZS13aWR0aD0iMyIgZmlsbD0ibm9uZSIgZD0iTTAtNzNWLTYyTDktNTgiLz4KICA8cGF0aCBmaWxsPSIjOWQ3MDU3IiBkPSJNLTE0IDBWLTE5QTE0IDE0IDAgMCAxIDE0LTE5VjAiLz48cGF0aCBzdHJva2U9IiM3MWNmZTAiIHN0cm9rZS13aWR0aD0iMjEiIGQ9Ik0tNTgtMzNWLTExTTU4LTMzVi0xMSIvPgo8L2c+CjxwYXRoIGZpbGw9InVybCgjbmVhcikiIGQ9Ik0wIDczNFEyMjEgNjU4IDU1MSA3MzZUMTEyMiA3MzRUMTYwMCA2OTFWOTUwSDAiLz4KPHBhdGggZmlsbD0iI2UwZmE4NiIgZD0iTTAgNzM0UTIyMSA2NTggNTUxIDczNlQxMTIyIDczNFQxNjAwIDY5MVY3MTJRMTQzNSA2NTQgMTEyMiA3NTRUNTUxIDc1NVQwIDc3NloiLz4KPHBhdGggZmlsbD0iIzk2ZTg2OSIgZD0iTTAgODkxUTI1OSA3OTkgNTIyIDg3NFE5MzAgOTkwIDEyNDEgODQxUTE0NDcgNzYxIDE2MDAgNzg4Vjk1MEgwIi8+CjxnIG9wYWNpdHk9Ii42OSI+CiAgPHVzZSBocmVmPSIjdHVmdCIgeD0iMzA2IiB5PSI3ODYiLz48dXNlIGhyZWY9IiN0dWZ0IiB4PSIxNzAiIHk9Ijg1MyIvPjx1c2UgaHJlZj0iI3R1ZnQiIHg9IjEzNzIiIHk9Ijc2MSIvPjx1c2UgaHJlZj0iI3R1ZnQiIHg9IjExMjQiIHk9Ijg5NSIvPjx1c2UgaHJlZj0iI3R1ZnQiIHg9IjQ0NiIgeT0iOTE2Ii8+PHVzZSBocmVmPSIjdHVmdCIgeD0iMTQ4MCIgeT0iODEwIi8+PHVzZSBocmVmPSIjdHVmdCIgeD0iMTA3IiB5PSI3MTMiLz4KPC9nPgo8dXNlIGhyZWY9IiNzaHJ1YnMiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAgOTUwKSBzY2FsZSgxLjUyKSIvPjx1c2UgaHJlZj0iI3NocnVicyIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTYwMCA5NTApIHNjYWxlKC0xLjczIDEuNikiLz4KPHVzZSBocmVmPSIjZmxvd2VyIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSg4NSA4ODIpIHJvdGF0ZSgtMTIpIHNjYWxlKDEuNCkiLz48dXNlIGhyZWY9IiNmbG93ZXIiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE2OCA5MDQpIHJvdGF0ZSgyMikgc2NhbGUoLjg1KSIvPgo8dXNlIGhyZWY9IiNmbG93ZXIiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE1MTAgODgzKSByb3RhdGUoMTQpIHNjYWxlKDEuNSkiLz48dXNlIGhyZWY9IiNmbG93ZXIiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE0MTAgOTAwKSByb3RhdGUoLTE4KSIvPgo8dXNlIGhyZWY9IiNmbG93ZXIiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI1OCA2ODcpIHNjYWxlKC41KSIvPjx1c2UgaHJlZj0iI2Zsb3dlciIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTI1OCA3OTkpIHNjYWxlKC42MSkiLz4KPHVzZSBocmVmPSIjZmxvd2VyIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzOTEgODI3KSBzY2FsZSguNjMpIi8+PHVzZSBocmVmPSIjZmxvd2VyIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNTQ0IDY4Mikgc2NhbGUoLjU1KSIvPgo8ZyBpZD0ibmFycm93Ij4KICA8dXNlIGhyZWY9IiNjbG91ZCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDYwIDExMykgc2NhbGUoLjcpIi8+CiAgPHVzZSBocmVmPSIjY2xvdWQiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDk2NiAxMDMpIHNjYWxlKC42NikiLz4KICA8dXNlIGhyZWY9IiNzaGluZSIgeD0iNjc1IiB5PSIxMDgiLz48dXNlIGhyZWY9IiNzaGluZSIgeD0iOTM2IiB5PSIxNDciLz4KICA8dXNlIGhyZWY9IiNmbG93ZXIiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDYwMSA4OTcpIHJvdGF0ZSgtMTIpIi8+CiAgPHVzZSBocmVmPSIjZmxvd2VyIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSg2NDkgOTExKSByb3RhdGUoMTIpIHNjYWxlKC42NykiLz4KICA8dXNlIGhyZWY9IiNmbG93ZXIiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDk5MSA4ODgpIHJvdGF0ZSgxNikgc2NhbGUoLjk2KSIvPgogIDx1c2UgaHJlZj0iI3R1ZnQiIHg9IjkwNCIgeT0iOTIzIi8+CjwvZz4KPC9zdmc+Cg==#narrow); }
+  #home { width: 91vw; }
+  h1 { width: 66rem; margin-bottom: 3rem; }
+  #home h2 { font-size: 3rem; margin-bottom: 2rem; }
+  #modes .choice { height: 21rem; }
+  .preview { height: 10.8rem; }
+  .primary { margin-top: 5rem; }
+  #board { width: min(58rem,90vw); }
+}
+@media (max-width: 630px) and (orientation:portrait) {
+  :root { font-size: min(clamp(7px,1.94vw,10px),1.04dvh); }
+  footer { bottom: .5rem; }
+  .brand { font-size: 18px; }
+  .tools { gap: 8px; }
+  .pill { font-size: 14px; padding: 0 12px; height: 40px; }
+  #sound { width: 40px; padding: 9px; }
+  header { top: 15px; }
+  #home { width: 94vw; }
+  h1 { width: min(96%,49rem); margin-bottom: 2.4rem; }
+  .choices { gap: 1.1rem; }
+  .choice { border-radius: 1.9rem; border-width: .36rem; }
+  .tick { right: .48rem; top: .48rem; width: 2.6rem; height: 2.6rem; }
+  #modes .choice { height: 19rem; }
+  #modes .choice > svg { width: 7.8rem; height: 7.8rem; }
+  .choice b { font-size: 2.27rem; }
+  .choice small { font-size: 1.5rem; }
+  .preview { height: 9rem; border-radius: 1.5rem 1.5rem 0 0; }
+  .stats { padding: 1.3rem; }
+  .stats span { gap: .2rem; }
+  #board { width: min(90vw,52dvh); gap: 1rem; padding: 1.45rem; }
+  .paper { padding: 3rem 2.4rem; }
+}
+@media (orientation: landscape) and (max-height: 660px) {
+  :root { font-size: clamp(6.5px,1.12vh,7.5px); }
+  header { top: 1.5rem; }
+  main { padding: 3rem 0 4rem; }
+  #game { width: min(59rem,59vw); }
+  #board { width: min(43rem,59vw); }
+  .brand { font-size: 16px; }
+  .pill { font-size: 14px; }
+}
+@media (orientation: landscape) and (max-height: 560px) {
+  footer { width: 46%; bottom: .5rem; }
+  main:has(#home:not([hidden])) + footer { top: 8.2rem; bottom: auto; left: 3.1%; width: 116px; }
+  main { padding-top: 9rem; }
+  main:has(#home:not([hidden])) { padding: .5rem 0 1.5rem; }
+  h1 { width: min(36rem,39vw); margin-bottom: .3rem; }
+  #home h2 { font-size: 2.3rem; margin-bottom: .8rem; }
+  #modes { margin-bottom: 1.5rem; }
+  #modes .choice { height: 13.6rem; }
+  #modes .choice > svg { width: 5.8rem; height: 5.8rem; margin: 0; }
+  .choice small { font-size: 12px; margin-top: 0; }
+  .preview { height: 8rem; }
+  #start { margin-top: 2rem; height: 6.8rem; }
+  #help { font-size: 0; padding: 0 1.5rem; }
+  #help span { width: 24px; height: 24px; }
+  main:has(#game:not([hidden])) { padding: 0; }
+  #game { width: 96vw; display: grid; grid-template-columns: 1fr min(50vw,93dvh); gap: 1.2rem; align-items: center; }
+  #board { grid-column: 2; grid-row: 1/6; width: 100%; margin: 0; gap: 1rem; padding: 1.25rem; }
+  .stats { margin-top: 7rem; padding: .6rem 1rem; }
+  .stats svg { width: 2.5rem; }
+  header:has(#back:not([hidden])) { right: 58%; }
+  #instruction { margin: 0; font-size: 2.4rem; }
+  #game .primary { margin: 0 auto 2rem; }
+  .confetti { left: 70%; }
+}
+.launch, #ages { display: flex; align-items: center; justify-content: center; }
+.launch { gap: 3rem; margin-top: 4rem; }
+.launch #start { margin: 0; width: 30rem; }
+#ages { background: white; padding: .52rem; box-shadow: 0 .45rem #52999d57; border-radius: 5rem; gap: .2rem; }
+#ages button { font-size: 1.93rem; font-weight: 850; padding: 1.2rem 1.3rem; border-radius: 4rem; white-space: nowrap; }
+#ages [aria-pressed=true] { color: white; background: #1979eb; box-shadow: inset 0 -.36rem #145dc2; }
+@media (max-width: 630px) and (orientation:portrait) {
+  .launch { flex-direction: column; gap: 1.9rem; margin-top: 2.4rem; }
+  .launch #start { width: 25rem; font-size: 2.6rem; height: 6.6rem; }
+  #ages button { padding: 1.2rem 1.25rem; font-size: max(13px,1.88rem); }
+  .stats { font-size: 1.68rem; }
+}
+@media (orientation:landscape) and (max-height:560px) {
+  .launch { margin-top: 2rem; }
+  .stats { font-size: 1.63rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
+</style>
+  <style>
+/* Challenge selection */
+#activities { grid-template-columns: repeat(4,1fr); gap: 1.65rem; }
+#activities .choice { border-radius: 2.35rem; }
+#activities b { line-height: 4.6rem; font-size: 2.14rem; }
+#activities .choice:nth-child(1), [data-activity="0"] { --sky: #65beff; --deep: #3461c9; }
+#activities .choice:nth-child(2), [data-activity="1"] { --sky: #ffc966; --deep: #fc7350; }
+#activities .choice:nth-child(3), [data-activity="2"] { --sky: #be9bff; --deep: #7051cb; }
+#activities .choice:nth-child(4), [data-activity="3"] { --sky: #63e1d1; --deep: #0b929a; }
+#activities .preview, .intro .preview { background: linear-gradient(155deg,var(--sky),var(--deep)); gap: 3%; }
+.preview i { width: 24%; aspect-ratio: .82; background: #fff; border-radius: 22%; color: var(--deep); font: 900 3.2rem/1 Arial,sans-serif; display: grid; place-items: center; box-shadow: 0 .42rem #193c6754; }
+.preview i:first-child { transform: rotate(-12deg) translateY(10%); }
+.preview i:last-child { transform: rotate(12deg) translateY(10%); }
+.preview i:nth-child(2) { background: #fff594; transform: translateY(-5%); }
+.preview i svg { width: 90%; }
+#activities .choice:nth-child(3) i, .intro[data-activity="2"] i { border-radius: .6rem; transform: none; }
+#activities .choice:nth-child(4) i,.intro[data-activity="3"] i { border-radius: 20%; background: linear-gradient(#ffd563 0 18%,#c55818 18% 26%,#ffa334 26%); border: .28rem solid #fff1a9; aspect-ratio: 1; }
+#board.intro,#board.flash,#board.reverse,#board.cards,#board.trackers {
+  display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 1.4rem;
+  background: linear-gradient(140deg,#fff,#eff8ff);
+}
+#board.intro .preview { width: 62%; height: 37%; border-radius: 2.5rem; }
+#board.intro p { margin: 1.3rem 1rem 0; font-size: 2.35rem; font-weight: 750; line-height: 1.7; }
+.readout { background: #1a355f; color: #fff8a8; font: 800 4.8rem/1.7 Consolas,monospace; border-radius: 1.8rem; letter-spacing: .06em; width: 100%; }
+.readout .wrong { color: #ff928d; text-decoration: underline; }
+.flash .readout { display: flex; justify-content: center; }
+.flash .readout span { width: 1em; max-width: 10%; letter-spacing: 0; }
+.flash .readout:has(:nth-child(9)) { font-size: min(3.75rem,8vw); }
+.readout .right { color: #7ef5be; }
+.reverse .readout { font-family: inherit; font-size: 3.6rem; }
+.keys,.deck,.tray { width: 100%; display: grid; grid-template-columns: repeat(var(--columns),minmax(0,1fr)); gap: 1rem; }
+.keys { flex: 1; }
+.keys button,.deck div,.tray button { background: #fff; box-shadow: inset 0 -.4rem #1f74bb25,0 .28rem .28rem #15377624; border: .26rem solid #b5dcff; border-radius: 1.5rem; color: #154778; font: 900 3.3rem/1 Arial,sans-serif; }
+.keys button:active:not(:disabled),.keys .lit { background: #ffdf4a; border-color: #fa851f; color: #814209; }
+.keys .lit { box-shadow: 0 0 1rem #ffb324; transform: scale(1.04); }
+.reverse .keys button { font-size: 4.8rem; }
+.reverse .keys button:not(.lit):disabled { background: #e4eaff; border-color: #c6c9f5; color:#554aa0; }
+.solution { padding: .55rem 1.6rem; border-radius: 2.5rem; color: #156642; background: #bff4d5; font-size: 2.1rem; font-weight: 850; }
+.flash:not(.revealed) .keys,.cards:not(.revealed) .tray { display: none; }
+.deck,.tray { height: 46%; grid-template-rows: repeat(2,minmax(0,1fr)); }
+.deck div,.tray button { display: grid; place-items: center; padding: .5rem; min-height: 0; position: relative; }
+.deck svg,.tray svg { position: absolute; width: 82%; height: 82%; }
+.deck div { background: #fff6d5; border-color: #ffc562; }
+.deck .covered { background: #6d5bd1; color: white; border-color: #b6a4ff; }
+.tray { border-top: .33rem dashed #a5cdeb; padding-top: 1.5rem; }
+.tray button[data-mark]:not([data-mark=""]),.boxes button[data-mark]:not([data-mark=""]) { outline: .42rem solid var(--mark); }
+.tray button[data-mark]:not([data-mark=""])::after,.boxes button[data-mark]:not([data-mark=""])::after {
+  content: "✓"; position: absolute; top: -.75rem; right: -.7rem; color: white; background: var(--mark);
+  font: 900 2rem/2.8rem Arial; width: 2.8rem; border-radius: 50%; z-index: 1;
+}
+#board [data-id][data-mark="wrong"]::after { content:"✕"; }
+#board [data-id][data-mark="miss"]::after { content:"★"; }
+#board.trackers { background: radial-gradient(#3aaab7,#125980); }
+.boxes { position: relative; width: 100%; height: auto; aspect-ratio: var(--columns) / 2; max-height: 74%; }
+.boxes button { position: absolute; top: 0; left: 0; width: calc(100% / var(--columns)); height: 50%; transition: none; border-radius: 20%; }
+.boxes button span { display: block; position: absolute; inset: 12% 9%; border-radius: 20%; background: linear-gradient(#ffe485 0 10%,#ffbc2f 11% 24%,#bd531a 24% 33%,#fe9736 33% 85%,#e86a21 86%); border: .4rem solid #ffe5a2; box-shadow: 0 .48rem #1339588c; }
+.boxes button:not(.lit) span::after { content: ''; position: absolute; width: 21%; height: 30%; top: 18%; left: 39%; background: #ffe783; border: .23rem solid #9c500d; border-radius: 30%; }
+.boxes button:not(.lit) svg { display: none; }
+.boxes button.lit span { background: #fff9c1; }
+.boxes button.lit svg { filter: drop-shadow(0 0 1rem #ffe600); }
+@media (max-width: 630px) and (orientation:portrait) {
+  #activities { gap: .75rem; }
+  #activities .choice { border-radius: 1.55rem; }
+  #activities b { font-size: 1.85rem; }
+  #activities .preview { border-radius: 1.1rem 1.1rem 0 0; }
+  #activities i { font-size: 1.96rem; width: 27%; }
+  .readout { font-size: min(4.8rem,10.5vw); }
+  .keys button { font-size: 3rem; }
+  .reverse .keys button { font-size: 4rem; }
+}
+</style>
+</head>
+<body>
+  <div class="scenery" aria-hidden="true"></div>
+  <header>
+    <div class="brand"><span data-icon="brain"></span>灵活脑学校</div>
+    <button id="back" class="pill" hidden><span data-icon="back"></span>返回</button>
+    <div class="tools">
+      <button id="sound" class="pill"></button>
+      <button id="help" class="pill"><span data-icon="help"></span>玩法说明</button>
+    </div>
+  </header>
+  <main>
+    <section id="home">
+      <h1 aria-label="记住它们"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NjAgMTg0Ij4KPGRlZnM+CiAgPGxpbmVhckdyYWRpZW50IGlkPSJmb3giIHgyPSIuMiIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiNmZmI1MmIiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZjcwMWQiLz48L2xpbmVhckdyYWRpZW50PgogIDxsaW5lYXJHcmFkaWVudCBpZD0id2hpdGUiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIuNiIgc3RvcC1jb2xvcj0id2hpdGUiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNiMWVkZmYiLz48L2xpbmVhckdyYWRpZW50PgogIDxsaW5lYXJHcmFkaWVudCBpZD0iZ29sZCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9Ii40IiBzdG9wLWNvbG9yPSIjZmZmNTZhIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZhZjFmIi8+PC9saW5lYXJHcmFkaWVudD4KICA8ZyBpZD0id29yZCIgZm9udC1mYW1pbHk9Ik5vdG8gU2FucyBTQyxNaWNyb3NvZnQgWWFIZWksc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMDciIGZvbnQtd2VpZ2h0PSIxMDAwIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KICAgIDx0ZXh0IHg9IjE4NCIgeT0iMTM3IiB0cmFuc2Zvcm09InJvdGF0ZSgtOCAyMzggOTIpIj7orrA8L3RleHQ+CiAgICA8dGV4dCB4PSIyOTMiIHk9IjEzMSIgdHJhbnNmb3JtPSJyb3RhdGUoMiAzNDUgODUpIj7kvY88L3RleHQ+CiAgICA8dGV4dCB4PSI0MDMiIHk9IjEzMSIgdHJhbnNmb3JtPSJyb3RhdGUoLTQgNDU2IDg2KSI+5a6DPC90ZXh0PgogICAgPHRleHQgeD0iNTEyIiB5PSIxMzciIHRyYW5zZm9ybT0icm90YXRlKDcgNTY2IDkwKSI+5LusPC90ZXh0PgogIDwvZz4KICA8cGF0aCBpZD0ic3BhcmsiIGQ9Ik0wLTIwUTQtNCAxNiAwUTQgMyAwIDIwUS00IDQtMTYgMFEtNC00IDAtMjAiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPC9kZWZzPgo8ZyBmaWxsPSIjZmZkYzMyIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjQiPgogIDx1c2UgaHJlZj0iI3NwYXJrIiB4PSIxNzQiIHk9IjQ2Ii8+PHVzZSBocmVmPSIjc3BhcmsiIHg9IjYzOCIgeT0iMTI2Ii8+CiAgPHVzZSBocmVmPSIjc3BhcmsiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE4IDcyKSBzY2FsZSguNjgpIi8+CjwvZz4KPGcgdHJhbnNmb3JtPSJyb3RhdGUoLTcgMTAwIDEwMCkiIHN0cm9rZT0iIzc2M2IyNiIgc3Ryb2tlLXdpZHRoPSI0LjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI+CiAgPHBhdGggZmlsbD0idXJsKCNmb3gpIiBkPSJNOTIgMTQ5UTMwIDE4NCA4IDk4UTc2IDg1IDkyIDE0OSIvPgogIDxwYXRoIGZpbGw9IiNmZmY4ZTciIGQ9Ik0yNCAxMzVRMTQgMTI2IDggOThRMzAgOTMgNDcgMTAwTDM4IDExOEwyOCAxMTRaIi8+CiAgPHBhdGggZmlsbD0idXJsKCNmb3gpIiBkPSJNNzYgMTE2UTUxIDEzMSA1MyAxNTJRNTIgMTY4IDcxIDE1NlExMDMgMTc0IDEzNSAxNTVRMTU3IDE2OSAxNTEgMTQyTDE0MCAxMjVRMTc0IDEzMCAxNzkgOTZDMTgzIDc0IDE1NiA3NCAxNTQgOTRMMTM1IDEwMVoiLz4KICA8cGF0aCBmaWxsPSIjZmZmYmVhIiBzdHJva2U9Im5vbmUiIGQ9Ik04MCAxNTVRNzQgMTM5IDkwIDEyM0gxMThRMTM1IDE0MyAxMjcgMTU1UTEwMyAxNjcgODAgMTU1Ii8+CiAgPHBhdGggZmlsbD0iIzA4YjVmNSIgZD0iTTc3IDExMEwxMjkgMTA5TDEzMCAxMjRMMTA1IDE0NEw3NSAxMjVaIi8+CiAgPHBhdGggZmlsbD0iI2ZmZDQzYiIgZD0iTTEwMCAxMjRMMTExIDEyNUwxMTAgMTM3TDk4IDEzNloiLz4KICA8cGF0aCBmaWxsPSIjMjViMmVlIiBkPSJNMTI0IDExMlExNDUgOTYgMTU3IDc0TDE3MCA3N0wxMzcgMTE5WiIvPgogIDxwYXRoIGZpbGw9InVybCgjZm94KSIgZD0iTTQzIDczUTI5IDIyIDQwIDExUTQ5IDMgODMgMzFRMTA3IDI1IDEyOSAzNVExNTggMTIgMTY2IDIwUTE3NCAyNiAxNTggODBMMTY0IDg4TDE1NCA4OEwxNTcgOTlRMTM4IDEyNCAxMDIgMTI0UTYwIDEyNCAzNyA5NUw0MyA4N0wzNCA4NVoiLz4KICA8cGF0aCBmaWxsPSIjYjg0ZDJjIiBzdHJva2U9Im5vbmUiIGQ9Ik00OCA1NVEzOCAxMiA3MiAzOFpNMTM2IDQyUTE2OCAyMSAxNTMgNjFaIi8+CiAgPHBhdGggZmlsbD0iI2ZmYWM5NiIgc3Ryb2tlPSJub25lIiBkPSJNNTAgNTZRNDQgMjggNjYgNDFaTTE0MSA0NFExNjIgMzMgMTUyIDU3WiIvPgogIDxwYXRoIGZpbGw9IiNmZmY4ZGYiIHN0cm9rZT0ibm9uZSIgZD0iTTQzIDkxUTYyIDc1IDg1IDkyUTEwMiA4MSAxMTYgOTNRMTM3IDc5IDE1NSA5NFExMzQgMTIyIDEwMiAxMjJRNjYgMTIyIDQzIDkxIi8+CiAgPHBhdGggZmlsbD0iI2ZmOTAyMCIgZD0iTTc3IDMwUTcyIDIwIDg0IDI2TDkwIDMwUTkzIDE2IDEwNiAyOSIvPgogIDxnIHN0cm9rZT0ibm9uZSIgZmlsbD0iIzQyMmMzNSI+PGVsbGlwc2UgY3g9IjczIiBjeT0iNzUiIHJ4PSI2IiByeT0iOSIvPjxlbGxpcHNlIGN4PSIxMjgiIGN5PSI3NSIgcng9IjYiIHJ5PSI5Ii8+CiAgICA8cGF0aCBkPSJNOTQgODZRMTAxIDgyIDEwOCA4NlExMDcgOTIgMTAxIDkyUTk1IDkyIDk0IDg2Ii8+CiAgICA8ZyBmaWxsPSJ3aGl0ZSI+PGNpcmNsZSBjeD0iNzUiIGN5PSI3MiIgcj0iMi40Ii8+PGNpcmNsZSBjeD0iMTMwIiBjeT0iNzIiIHI9IjIuNCIvPjwvZz4KICAgIDxnIGZpbGw9IiNmZjkyODAiPjxlbGxpcHNlIGN4PSI2MCIgY3k9IjkwIiByeD0iMTAiIHJ5PSI1Ii8+PGVsbGlwc2UgY3g9IjEzOSIgY3k9IjkwIiByeD0iMTAiIHJ5PSI1Ii8+PC9nPgogIDwvZz4KICA8cGF0aCBmaWxsPSIjZjc2NTY1IiBzdHJva2U9IiM0MjJjMzUiIHN0cm9rZS13aWR0aD0iMyIgZD0iTTg3IDk0UTEwMSAxMDAgMTE0IDk0UTEwNCAxMjAgODcgOTRaIi8+CiAgPHBhdGggZmlsbD0iI2ZmYWYyNCIgZD0iTTY0IDEyMFEzNiAxMTIgMzcgMTMyUTQxIDE0NSA2NSAxNDAiLz4KPC9nPgo8ZyBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMyIgZmlsbD0iI2ZmYWQxYiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CiAgPHBhdGggZD0iTTU4NSAyOEw1OTIgNkw2MDYgMTJMNTk2IDMyWiBNNjA3IDM2TDYyOCAxOEw2MzYgMzJMNjEzIDQ1WiBNNjIwIDUyTDY0MyA0OEw2NDQgNjFMNjIxIDYxWiIvPgo8L2c+Cjx1c2UgaHJlZj0iI3dvcmQiIHN0cm9rZS13aWR0aD0iMTkiIHN0cm9rZT0iIzI2ODhjNSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCA5KSIvPgo8dXNlIGhyZWY9IiN3b3JkIiBzdHJva2Utd2lkdGg9IjE4IiBzdHJva2U9IiMxNzQ5N2YiLz4KPHVzZSBocmVmPSIjd29yZCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2U9IiMyZjk5ZGIiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAgNCkiIGZpbGw9IiMyZjk5ZGIiLz4KPGNsaXBQYXRoIGlkPSJsZWZ0Ij48cGF0aCBkPSJNMCAwSDQwNFYxODRIMFoiLz48L2NsaXBQYXRoPgo8Y2xpcFBhdGggaWQ9InJpZ2h0Ij48cGF0aCBkPSJNNDA0IDBINjYwVjE4NEg0MDRaIi8+PC9jbGlwUGF0aD4KPHVzZSBocmVmPSIjd29yZCIgY2xpcC1wYXRoPSJ1cmwoI2xlZnQpIiBmaWxsPSJ1cmwoI3doaXRlKSIgc3Ryb2tlPSJ1cmwoI3doaXRlKSIgc3Ryb2tlLXdpZHRoPSIxLjMiLz4KPHVzZSBocmVmPSIjd29yZCIgY2xpcC1wYXRoPSJ1cmwoI3JpZ2h0KSIgZmlsbD0idXJsKCNnb2xkKSIgc3Ryb2tlPSJ1cmwoI2dvbGQpIiBzdHJva2Utd2lkdGg9IjEuMyIvPgo8L3N2Zz4K" alt="记住它们" draggable="false"></h1>
+      <h2>选择模式</h2>
+      <div id="modes" class="choices" role="group" aria-label="选择模式"></div>
+      <h2>选择玩法</h2>
+      <div id="activities" class="choices" role="group" aria-label="选择玩法"></div>
+      <div class="launch">
+        <div id="ages" role="group" aria-label="选择年龄段，决定每局的起始难度">
+          <button>6–7 岁</button><button>8–9 岁</button><button>10–12 岁</button><button>13 岁以上</button>
+        </div>
+        <button class="primary" id="start"><span data-icon="play"></span>开始游戏</button>
+      </div>
+    </section>
+    <section id="game" hidden>
+      <div class="stats"><span id="modeName"></span><span id="progress"></span><span id="score"></span></div>
+      <h2 id="instruction" aria-live="polite"></h2>
+      <div class="track"><div id="timer"></div></div>
+      <div id="board" role="group" aria-label="记忆挑战"></div>
+      <div id="hint" aria-live="polite"></div>
+      <button class="primary" id="ready">准备好了</button>
+    </section>
+    <section id="result" class="paper" hidden>
+      <div data-icon="cup"></div>
+      <h2 id="resultTitle"></h2>
+      <strong id="total"></strong>
+      <p id="details"></p>
+      <p id="best"></p>
+      <button id="again" class="primary">再玩一次</button>
+      <div class="links"><button id="change">更换模式</button><button id="homeBtn">返回首页</button></div>
+    </section>
+  </main>
+  <footer>© 2026 Mr.Peng</footer>
+  <dialog id="rules" class="paper" aria-labelledby="rulesTitle">
+    <h2 id="rulesTitle">怎么玩？</h2>
+    <p id="guide"></p>
+    <p>每次点选都会立即判定。全部答对或点错一次后，先显示答案，再自动进入下一题。</p>
+    <p><b>起始难度</b>　6–7 岁从第 1 级开始，8–9 岁从第 2 级开始，10–12 岁从第 3 级开始，13 岁以上从第 4 级开始。</p>
+    <p><b>自动调整</b>　连续答对两题升一级，连续答错两题降一级，调整后重新计数。每个年龄段都能玩第 1 至第 8 级。游戏等级仅用于出题。</p>
+    <p><b>轻松闯关</b>　共 10 题，慢慢想，不限时。</p>
+    <p><b>限时挑战</b>　60 秒内尽量多答对。每题 100 分，每连对一题多得 20 分，单题最高 200 分。观察和看答案也计时。</p>
+    <p><b>生存挑战</b>　有 3 颗心，每答错一题失去一颗。看看你能答对几题！</p>
+    <form method="dialog"><button class="primary">知道了</button></form>
+  </dialog>
+<script>
+// All graphics are embedded so the game also works from a local file.
+const svg = (name, box = '0 0 100 100') =>
+  `<svg aria-hidden="true" viewBox="${box}"><use href="#i-${name}"/></svg>`;
+
+const drawings = {
+  brain: `<g stroke="#243e68" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#ff94ae" d="M24 89Q4 86 9 66Q2 52 17 43Q19 22 47 31Q76 20 83 44Q99 51 91 68Q96 92 74 90Q62 99 50 91Q36 100 24 89Z"/>
+    <path fill="none" d="M10 66Q13 58 21 60M91 68Q89 59 80 60M24 89Q18 82 24 77M74 90Q83 84 76 78"/>
+    <path fill="#397be3" d="M24 21V39L53 47L79 35V16Z"/><path fill="#56a3ff" d="M5 19L46 4L93 16L52 32Z"/>
+    <path d="M9 22V40" stroke="#ffb01b"/></g><g fill="#243e68"><ellipse cx="36" cy="63" rx="4" ry="6"/><ellipse cx="65" cy="63" rx="4" ry="6"/><path d="M43 71Q50 83 58 71Z"/></g>`,
+  sound: `<path d="M12 39H30L53 19V81L30 61H12Z" fill="currentColor" stroke="currentColor" stroke-width="9" stroke-linejoin="round"/><path d="M68 34Q81 50 68 66M80 19Q105 50 80 81" stroke="currentColor" stroke-linecap="round" fill="none" stroke-width="8"/>`,
+  mute: `<path d="M12 39H30L53 19V81L30 61H12Z" fill="currentColor" stroke="currentColor" stroke-width="9" stroke-linejoin="round"/><path d="M68 38L91 62M68 62L91 38" stroke="currentColor" stroke-linecap="round" stroke-width="9"/>`,
+  help: `<circle r="45" cx="50" cy="50" fill="currentColor"/><path d="M35 36C36 14 72 20 64 40Q62 44 51 50L50 56" fill="none" stroke="white" stroke-width="11" stroke-linecap="round"/><circle r="6" cx="50" cy="73" fill="white"/>`,
+  back: `<path d="M60 17L25 50L60 83M30 50H88" fill="none" stroke="currentColor" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>`,
+  play: `<path d="M20 17Q20 3 35 11L88 42Q100 50 88 58L35 89Q20 97 20 83Z" fill="currentColor"/>`,
+  check: `<path d="M19 51L40 72L81 29" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>`,
+  cross: `<path d="M26 26L74 74M26 74L74 26" stroke="currentColor" stroke-width="15" stroke-linecap="round"/>`,
+  sprout: `<ellipse cx="50" cy="90" rx="39" ry="5" fill="#62be68" opacity=".3"/>
+    <path fill="#c88440" stroke="#88492c" stroke-width="3" d="M13 88Q14 79 25 80Q30 72 38 73Q45 61 61 70Q75 68 77 79Q86 78 88 88Q52 94 13 88Z"/>
+    <path fill="none" stroke="#f8bc64" stroke-width="4" stroke-linecap="round" d="M28 82L35 80M61 75L65 76"/>
+    <path d="M50 73Q49 44 65 32M50 59Q47 47 32 43" fill="none" stroke="#19804d" stroke-width="7" stroke-linecap="round"/>
+    <path fill="url(#green)" stroke="#138051" stroke-width="3" d="M45 53Q13 63 6 27Q43 21 45 53ZM53 45C48 17 71 14 92 6Q96 48 53 45Z"/>
+    <path d="M54 45L78 24M45 53L24 39" stroke="#249746" stroke-width="3" stroke-linecap="round"/>
+    <path stroke="#e4ff91" d="M16 31Q23 30 29 33M61 30Q64 24 75 21" fill="none" stroke-linecap="round" stroke-width="4"/>
+    <path fill="#ffbd17" d="M33 3Q35 12 43 13Q35 14 33 23Q31 14 23 13Q31 12 33 3M84 50Q86 58 93 59Q85 60 84 68Q82 60 75 59Q82 58 84 50"/>`,
+  watch: `<g transform="rotate(12 54 56)" stroke="#b8521e" stroke-width="3">
+    <path fill="#ff9737" d="M48 23V12H62V23M71 26L79 15L90 24L82 35"/>
+    <rect x="42" y="3" width="26" height="11" rx="4" fill="#ffb72e"/>
+    <circle cx="55" cy="56" r="37" fill="url(#orange)"/><circle cx="55" cy="56" r="28" fill="#fffdf1"/>
+    <path fill="#ffdf80" stroke="none" d="M55 56V30A26 26 0 0 1 78 69Z"/>
+    <path d="M55 34V38M33 56H37M55 78V74M77 56H73" stroke-linecap="round"/>
+    <path d="M55 42V56L69 63" stroke="#784532" fill="none" stroke-width="5" stroke-linecap="round"/><circle cx="55" cy="56" r="4" fill="#ff852a"/>
+    <path d="M32 34Q39 27 46 26" fill="none" stroke-linecap="round" stroke="#fff88c" stroke-width="4"/></g>
+    <path d="M5 31H19M2 46H11M6 62H10" fill="none" stroke="#ffac24" stroke-linecap="round" stroke-width="5"/>`,
+  heart: `<path fill="url(#red)" stroke="#bc3151" stroke-width="4" d="M50 90C39 85 5 59 5 33C5 6 38 2 50 23C62 2 95 6 95 33C95 59 61 85 50 90Z"/>
+    <path d="M16 33Q18 20 30 20" stroke="#fff5ee" fill="none" stroke-width="7" stroke-linecap="round"/><path d="M71 62L78 53" stroke="#ff958a" stroke-width="5" stroke-linecap="round"/>`,
+  lives: `<use href="#i-heart" transform="translate(4 16) scale(.86) rotate(-9 50 50)"/>
+    <use href="#i-heart" transform="translate(72 2) scale(.28) rotate(22 50 50)"/><use href="#i-heart" transform="translate(0 4) scale(.2) rotate(-17 50 50)"/>`,
+  star: `<path fill="url(#yellow)" stroke="#df8710" stroke-width="4" stroke-linejoin="round" d="M43 10Q50-2 57 10L68 30L91 33Q102 36 94 46L77 63L81 86Q83 97 71 92L50 81L29 92Q17 97 19 86L23 63L6 46Q-2 36 9 33L32 30Z"/>
+    <path stroke="#fffec5" fill="none" stroke-linecap="round" stroke-width="5" d="M16 40L34 37L40 29"/>
+    <g fill="#784022"><ellipse cx="37" cy="51" rx="3.7" ry="6.5"/><ellipse cx="63" cy="51" rx="3.7" ry="6.5"/><path d="M43 58Q50 62 57 58Q51 74 43 58"/></g>
+    <g fill="#ff9372"><ellipse cx="28" cy="59" rx="6" ry="3.5"/><ellipse cx="72" cy="59" rx="6" ry="3.5"/></g>`,
+  leaf: `<path fill="url(#teal)" stroke="#075957" stroke-width="3" d="M8 89Q1 21 92 9Q92 99 8 89Z"/><path d="M7 92L72 32M33 66L34 46M47 55L67 54" fill="none" stroke="#5de49a" stroke-width="4" stroke-linecap="round"/>`,
+  bug: `<g fill="#d4ffff" stroke="#4ac3cb" stroke-width="2"><ellipse cx="25" cy="49" rx="22" ry="12" transform="rotate(26 25 49)"/><ellipse cx="75" cy="49" rx="22" ry="12" transform="rotate(-26 75 49)"/></g>
+    <ellipse cx="50" cy="67" rx="22" ry="26" fill="url(#light)" stroke="#ffcf33" stroke-width="3"/>
+    <path d="M41 27L33 11M59 27L67 11" stroke="#142956" stroke-width="4" stroke-linecap="round"/>
+    <ellipse cx="50" cy="39" rx="24" ry="21" fill="#203562"/><path d="M39 35V40M60 35V40M47 46Q50 49 53 46" stroke="#fff" fill="none" stroke-linecap="round" stroke-width="4"/>`,
+  cat: `<path fill="url(#orange)" stroke="#a65125" stroke-width="3" d="M10 50Q5-5 37 25Q50 21 63 25Q95-5 90 50Q105 91 50 91Q-5 91 10 50Z"/>
+    <path fill="#ff9076" d="M17 38L17 22L30 30M83 38L83 22L70 30"/>
+    <ellipse cx="50" cy="71" rx="30" ry="19" fill="#fff7dc"/><path d="M29 50V56M71 50V56M46 62H54L50 66Z" stroke="#532d2b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M39 70Q44 76 50 68Q56 76 61 70" fill="none" stroke="#532d2b" stroke-width="3"/>
+    <g fill="#ffefcb" stroke="#b97538" stroke-width="2"><rect x="13" y="78" width="22" height="15" rx="7"/><rect x="65" y="78" width="22" height="15" rx="7"/></g>`,
+  bunny: `<g stroke="#c77b61" stroke-width="3" fill="#fffcf2"><ellipse cx="32" cy="32" rx="12" ry="29"/><ellipse cx="68" cy="32" rx="12" ry="29"/><ellipse cx="50" cy="65" rx="42" ry="29"/></g>
+    <path d="M32 16V31M68 16V31M20 71H27M73 71H80" stroke="#ffaeaf" stroke-width="8" stroke-linecap="round"/>
+    <path d="M33 58V63M67 58V63M46 69Q50 75 54 69" fill="none" stroke="#532d2b" stroke-width="5" stroke-linecap="round"/>`,
+  cup: `<path d="M28 22H7Q7 55 36 56M72 22H93Q93 55 64 56" fill="none" stroke="#f1a316" stroke-width="8" stroke-linejoin="round"/>
+    <path fill="url(#yellow)" stroke="#e38912" stroke-width="3" d="M20 10H80Q80 57 57 66V78H68L77 90H23L32 78H43V66Q20 57 20 10Z"/><path fill="#f28d17" d="M50 20L55 31L67 32L58 41L60 53L50 47L40 53L42 41L33 32L45 31Z"/>`
+};
+
+Object.assign(drawings, {
+  apple: `<path d="M50 42Q48 22 39 12" fill="none" stroke-width="7" stroke="#7a4023"/><path d="M50 30Q50 6 83 8Q82 30 50 30" fill="#43b84c"/><path fill="url(#red)" stroke="#b13036" stroke-width="3" d="M50 35C-10 6 5 102 44 90L50 88C97 110 110 6 50 35"/><path d="M24 54Q24 43 34 42" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>`,
+  moon: `<path fill="url(#yellow)" stroke="#da8420" stroke-width="3" d="M64 6A44 44 0 1 0 94 64A39 39 0 0 1 64 6"/><path fill="#fe9114" d="M75 18L80 31L93 36L80 41L75 54L70 41L57 36L70 31Z"/>`,
+  gem: `<path fill="#5fe6ff" stroke="#2063bd" stroke-width="4" stroke-linejoin="round" d="M25 12H75L95 40L50 91L5 40Z"/><path fill="#238adb" d="M7 40H93L50 89Z"/><path fill="#8dfaff" d="M30 40L50 14L70 40L50 88Z"/><path fill="#e6ffff" d="M30 40L50 14L70 40Z"/>`,
+  fish: `<path fill="url(#orange)" stroke="#c25413" stroke-width="3" d="M70 48L94 25V79L70 57Q39 102 5 52Q39 0 70 48Z"/><path fill="#fff" d="M38 28Q54 55 38 76L50 74Q64 52 50 30Z"/><circle cx="24" cy="49" r="6" fill="#452f29"/>`,
+  cloud: `<path d="M23 77C-3 76-3 37 23 38C29 6 73 9 76 38C103 39 100 77 76 77Z" fill="#a1ecff" stroke="#408bd4" stroke-width="4"/><path stroke="#244982" stroke-width="5" stroke-linecap="round" fill="none" d="M32 47V53M65 47V53M42 57Q49 66 56 57"/>`,
+  flower: `<g fill="#df7bfc" stroke="#a441cb" stroke-width="3"><path d="M50 27C76-17 111 40 73 50C112 73 70 110 50 73C26 113-13 71 27 50C-14 28 31-13 50 27Z"/></g><circle cx="50" cy="50" r="17" fill="#ffdf43" stroke="#f18d26" stroke-width="3"/>`
+});
+
+const gradients = {
+  green: ['#c5f832','#3acc43','#15a751'], orange: ['#ffe461','#ffab2b','#ff741b'],
+  red: ['#ff92a2','#ff435f','#e11750'], yellow: ['#fff989','#ffde2d','#ffa319'],
+  teal: ['#55dd92','#16ab7d','#07848c'], light: ['#ffea42','#fff97e','#fffef1']
+};
+document.body.insertAdjacentHTML('afterbegin', `<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  ${Object.entries(gradients).map(([id, colors]) => `<linearGradient id="${id}" x2="0" y2="1">${colors.map((c,i) => `<stop offset="${i/2}" stop-color="${c}"/>`).join('')}</linearGradient>`).join('')}
+  ${Object.entries(drawings).map(([id, art]) => `<g id="i-${id}">${art}</g>`).join('')}
+</defs></svg>`);
+document.querySelectorAll('[data-icon]').forEach(el => el.innerHTML = svg(el.dataset.icon));
+
+const activities = [
+  ['闪读密码', '记住整串密码，消失后按从左到右的顺序输入。数字和符号都可能重复。'],
+  ['画卡侦探', '记住画卡上的图案。部分画卡翻面后，从下方选出所有被藏起来的图案。'],
+  ['倒放旋律', '看琴键依次亮起，再从最后一个开始倒着按。比如亮起 2、5、3，就按 3、5、2。'],
+  ['星盒追踪', '记住哪些盒子装着星星。盖上盒盖后盯紧它们，等交换结束再选出所有藏星星的盒子。'],
+];
+const [FLASH, CARDS, REVERSE, TRACK] = [0,1,2,3];
+let activity = FLASH;
+
+function setupChoices() {
+  const previews = [
+    '<i>7</i><i>3</i><i>★</i>',
+    [svg('cat'), '?', svg('bunny')].map(x => '<i>' + x + '</i>').join(''),
+    '<i>3</i><i>2</i><i>1</i>',
+    '<i></i><i>' + svg('star') + '</i><i></i>'
+  ];
+  previews.forEach((preview,i) => {
+    const label = '<span class="preview">' + preview + '</span><b>' + activities[i][0] + '</b>';
+    addChoice('activities', '', label, () => {
+      activity = i;
+      select('activities', activity);
+    });
+  });
+  select('activities', activity);
+}
+
+function startActivity() {
+  run.recordId = activity;
+  $('ready').hidden = false;
+  run.animateWatch = animateWatch;
+  $('instruction').textContent = activities[activity][0];
+  $('board').className = 'intro';
+  $('board').innerHTML = $('activities').children[activity].querySelector('.preview').outerHTML +
+    '<p>' + activities[activity][1] + '</p>';
+  $('board').dataset.activity = activity;
+  $('progress').textContent = $('ages').children[ageGroup].textContent;
+  $('score').textContent = ['10 题','60 秒','3 颗心'][mode];
+  $('timer').style.transform = 'scaleX(1)';
+  $('hint').textContent = `从第 ${run.level + 1} 级开始，难度自动调整`;
+}
+
+const deck = ['cat','star','leaf','watch','bug','bunny','heart','brain','cup','sprout',
+  'apple','moon','gem','fish','cloud','flower'];
+const pitches = [262,294,330,349,392,440,494,523];
+const random = n => Math.floor(Math.random() * n);
+function shuffled(items) {
+  const copy = [...items];
+  for (let i = copy.length-1; i > 0; i--) {
+    const j = random(i+1);
+    [copy[i],copy[j]] = [copy[j],copy[i]];
+  }
+  return copy;
+}
+function prepareChallenge(level) {
+  const board = $('board');
+  board.className = ['flash','cards','reverse','trackers'][activity];
+  board.dataset.activity = activity;
+  if (activity === FLASH || activity === REVERSE) {
+    const flash = activity === FLASH;
+    const length = (flash ? 3 : 2) + level;
+    run.keys = flash ? [...'123456789★0◆'] : Array.from({length:level < 3 ? 4 : level < 6 ? 6 : 8},(_,i)=>i+1);
+    const code = Array.from({length}, () => random(run.keys.length));
+    if (flash && level < 3) code.forEach((n,i) => { if (n === 9 || n === 11) code[i]=random(9); });
+    if (flash && level >= 3) code[random(length)] = random(2) ? 9 : 11;
+    if (code.every(n => n === code[0])) code[0] = (code[0]+1) % run.keys.length;
+    run.sequence = code;
+    if (!flash) run.tones = pitches;
+    run.input = [];
+    run.beat = 760 - level * 60;
+    run.duration = flash ? 2200 - 180 * level : length * run.beat;
+    run.step = -1;
+    $('instruction').textContent = flash ? '记住这串密码' : '留意亮起的顺序';
+    $('hint').textContent = flash ? '消失后，从左到右输入' : '随后倒着弹一遍';
+    board.innerHTML = '<div class="readout"></div><div class="keys">' +
+      run.keys.map((key,i) => `<button data-id="${i}" disabled>${key}</button>`).join('') +
+      '</div><div class="solution" hidden></div>';
+    board.querySelector('.keys').style.setProperty('--columns',flash ? 3 : run.keys.length/2);
+    if (flash) {
+      board.querySelector('.readout').innerHTML = code.map(n=>`<span>${run.keys[n]}</span>`).join('');
+    }
+    return;
+  }
+  if (activity === CARDS) {
+    const count = [4,6,6,8,8,8,10,10][level];
+    const hidden = [1,1,2,2,3,3,4,5][level];
+    run.duration = 3600 - 160*level;
+    run.cards = shuffled(deck).slice(0,count);
+    run.targets = new Set(shuffled(run.cards).slice(0,hidden));
+    const distractors = shuffled(deck.filter(c => !run.cards.includes(c))).slice(0,5);
+    run.options = shuffled([...run.targets,...distractors]);
+    $('instruction').textContent = '记住这些图案';
+    $('hint').textContent = `稍后有 ${hidden} 张画卡会翻面`;
+    board.innerHTML = '<div class="deck">' + run.cards.map(card => `<div>${svg(card)}</div>`).join('') +
+      '</div><div class="tray">' + run.options.map((card,i) =>
+        `<button disabled data-id="${i}">${svg(card)}</button>`).join('') + '</div>';
+    board.querySelector('.deck').style.setProperty('--columns',count/2);
+    board.querySelector('.tray').style.setProperty('--columns',Math.ceil(run.options.length/2));
+    return;
+  }
+  const count = level < 2 ? 4 : level < 5 ? 6 : 8;
+  run.columns = count/2;
+  run.targets = new Set(shuffled(Array.from({length:count},(_,i)=>i)).slice(0,1+Math.floor(level/3)));
+  run.beat = 760 - level*65;
+  run.peek = 1800 - level*90;
+  run.moves = boxMoves(count,3+level);
+  run.duration = run.peek + run.moves.length * run.beat;
+  $('instruction').textContent = '记住藏星星的盒子';
+  $('hint').textContent = `盯紧这 ${run.targets.size} 个盒子，等它们停下再选`;
+  board.style.setProperty('--columns',run.columns);
+  board.innerHTML = '<div class="boxes">' + Array.from({length:count},(_,i) =>
+    `<button disabled data-id="${i}"><span>${svg('star')}</span></button>`).join('') + '</div>';
+  run.boxes = [...board.querySelectorAll('button')];
+  run.boxes.forEach((el,i) => el.classList.toggle('lit',run.targets.has(i)));
+  run.closed = false;
+}
+
+// Each move swaps neighbouring boxes along opposite arcs. Track their identities, not their screen slots.
+function boxMoves(count, steps) {
+  const slots = Array.from({length:count},(_,i)=>i), moves = [];
+  const pairs = [];
+  slots.forEach(i => {
+    if ((i+1)%run.columns) pairs.push([i,i+1]);
+    if (i<run.columns) pairs.push([i,i+run.columns]);
+  });
+  let last;
+  for (let i=0;i<steps;i++) {
+    const options = shuffled(pairs.filter(pair=>pair!==last));
+    const pair = (i%3 !== 1 && options.find(([a,b])=>run.targets.has(slots[a]) !== run.targets.has(slots[b]))) || options[0];
+    const [a,b] = pair;
+    moves.push({slots:[...slots],a,b});
+    [slots[a],slots[b]] = [slots[b],slots[a]];
+    last = pair;
+  }
+  return moves;
+}
+
+function animateWatch(elapsed) {
+  if (activity === REVERSE) {
+    const step = Math.floor(elapsed/run.beat);
+    const key = run.sequence[step];
+    if (step !== run.step && key !== undefined) {
+      run.step = step;
+      play([pitches[key]]);
+      $('board').querySelector('.readout').textContent = `第 ${step+1} / ${run.sequence.length} 个音`;
+    }
+    $('board').querySelectorAll('.keys button').forEach((el,i) =>
+      el.classList.toggle('lit', i === key && elapsed%run.beat < run.beat*.74));
+  }
+  if (activity !== TRACK) return;
+  if (!run.closed && elapsed >= run.peek) {
+    run.boxes.forEach(el => el.classList.remove('lit'));
+    run.closed = true;
+    $('instruction').textContent = '跟紧它们！';
+  }
+  const position = Math.max(0, (elapsed-run.peek)/run.beat);
+  const index = Math.min(run.moves.length-1,Math.floor(position));
+  const {slots,a,b} = run.moves[index];
+  const t = Math.min(1,position-index);
+  const forward = (1-Math.cos(t*Math.PI))/2, arc = Math.sin(Math.PI*t)*.42;
+  slots.forEach((id,i) => {
+    const sign = i===a ? 1 : i===b ? -1 : 0;
+    const x = i%run.columns + sign*(b-a===1 ? forward : arc);
+    const y = Math.floor(i/run.columns) + sign*(b-a===1 ? arc : forward);
+    run.boxes[id].style.transform = `translate(${x*100}%,${y*100}%)`;
+    if (elapsed >= run.duration) run.boxes[id].setAttribute('aria-label',`第${Math.round(y)+1}行第${Math.round(x)+1}列`);
+  });
+}
+
+function ask() {
+  $('instruction').textContent = [
+    '按原顺序输入密码', '翻过去的是哪些图案？', '从最后一个音倒着弹', '星星藏在哪些盒子里？',
+  ][activity];
+  if (activity === CARDS) {
+    $('board').querySelectorAll('.deck div').forEach((el,i)=>{
+      if (run.targets.has(run.cards[i])) {
+        el.textContent = '?';
+        el.className = 'covered';
+      }
+    });
+  }
+  if (activity === REVERSE) run.sequence.reverse();
+  $('board').classList.add('revealed');
+  $('board').querySelectorAll('button').forEach(el=>el.disabled=false);
+  draw();
+}
+
+function drawChallenge() {
+  const feedback = run.phase === 'feedback';
+  const board = $('board');
+  if (ordered()) {
+    const line = board.querySelector('.readout');
+    line.innerHTML = run.sequence.map((id,i)=>{
+      const value = run.input[i];
+      const mark = value === undefined ? '' : value === id ? 'right' : 'wrong';
+      return `<span class="${mark}">${value === undefined ? '·' : run.keys[value]}</span>`;
+    }).join('');
+    if (feedback && !run.success) {
+      const solution = board.querySelector('.solution');
+      solution.textContent = '正确顺序　' + run.sequence.map(id=>run.keys[id]).join('');
+      solution.hidden = false;
+    }
+  } else if (feedback && activity === CARDS) {
+    board.querySelectorAll('.deck div').forEach((el,i)=>el.innerHTML=svg(run.cards[i]));
+  }
+  board.querySelectorAll('[data-id]').forEach(el=>{
+    el.disabled = feedback;
+    if (ordered()) return;
+    const id = Number(el.dataset.id);
+    const key = activity === CARDS ? run.options[id] : id;
+    const chosen = run.picks.has(key), target = run.targets.has(key);
+    el.setAttribute('aria-pressed',chosen);
+    el.dataset.mark = markFor(chosen, target);
+    if (feedback && activity === TRACK) el.classList.toggle('lit',target);
+  });
+}
+
+const $ = id => document.getElementById(id);
+const modes = [
+  ['轻松闯关', '共 10 题 · 不限时', 'sprout'],
+  ['限时挑战', '60 秒 · 连击加分', 'watch'],
+  ['生存挑战', '3 颗心 · 挑战极限', 'lives']
+];
+
+function read(key) {
+  try { return Number(localStorage.getItem('memory.' + key)) || 0; }
+  catch { return 0; }
+}
+function save(key, value) {
+  try { localStorage.setItem('memory.' + key, value); }
+  catch { /* The game remains playable when storage is blocked. */ }
+}
+
+// Zero-based starting levels in the same order as the age buttons.
+const startingLevels = [0, 1, 2, 3];
+let mode = 0, ageGroup = 1;
+const ordered = () => Boolean(run.sequence);
+let muted = Boolean(read('mute')), audio;
+let run, frame;
+function play(notes, effect = 'tap') {
+  const Context = window.AudioContext || window.webkitAudioContext;
+  if (muted || !Context) return;
+  audio ??= new Context({latencyHint: 'interactive'});
+  if (audio.state !== 'running') audio.resume();
+  const error = effect === 'error', win = effect === 'win';
+  notes.forEach((frequency, i) => {
+    const start = audio.currentTime + i * (error ? .14 : .09);
+    const end = start + (win ? .4 : error ? .24 : .16);
+    const tone = audio.createOscillator(), gain = audio.createGain();
+    tone.type = error ? 'triangle' : 'sine';
+    tone.frequency.value = frequency;
+    if (error) tone.frequency.exponentialRampToValueAtTime(frequency * .7, end);
+    gain.gain.setValueAtTime(.001, start);
+    gain.gain.exponentialRampToValueAtTime(error ? .24 : win ? .17 : .12, start + .008);
+    gain.gain.exponentialRampToValueAtTime(.001, end);
+    tone.connect(gain).connect(audio.destination);
+    tone.start(start);
+    tone.stop(end);
+  });
+}
+function soundButton() {
+  $('sound').innerHTML = svg(muted ? 'mute' : 'sound');
+  $('sound').setAttribute('aria-label', muted ? '打开声音' : '关闭声音');
+}
+$('sound').onclick = () => {
+  muted = !muted;
+  if (muted && audio) {
+    audio.close();
+    audio = null;
+  }
+  save('mute', +muted);
+  soundButton();
+  play([660,880]);
+};
+soundButton();
+$('help').onclick = () => {
+  $('guide').textContent = activities[activity].join('　');
+  $('rules').showModal();
+};
+
+function select(group, current) {
+  Array.from($(group).children).forEach((el,i) => el.setAttribute('aria-pressed', i === current));
+}
+
+function addChoice(group, className, label, onSelect) {
+  const button = document.createElement('button');
+  button.className = 'choice ' + className;
+  button.innerHTML = label + '<span class="tick">' + svg('check') + '</span>';
+  button.onclick = () => {
+    onSelect();
+    play([group === 'modes' ? 554 : 698]);
+  };
+  $(group).append(button);
+}
+modes.forEach(([name, desc, art], i) => {
+  addChoice('modes', art, svg(art) + '<b>' + name + '</b><small>' + desc + '</small>', () => {
+    mode = i;
+    select('modes', mode);
+  });
+});
+select('modes', mode);
+setupChoices();
+
+Array.from($('ages').children).forEach((button,i) => button.onclick = () => {
+  ageGroup = i;
+  select('ages',i);
+  play([523 + 110*i]);
+});
+select('ages',ageGroup);
+
+function screen(id) {
+  cancelAnimationFrame(frame);
+  clearStars();
+  for (const item of ['home', 'game', 'result']) $(item).hidden = item !== id;
+  $('back').hidden = id === 'home';
+  document.querySelector('.brand').hidden = id !== 'home';
+  $('help').hidden = id !== 'home';
+  window.scrollTo(0, 0);
+}
+
+function start() {
+  screen('game');
+  $('game').removeAttribute('data-result');
+  play([523,659,784]);
+  run = { round: 0, correct: 0, points: 0, combo: 0, longest: 0, lives: 3,
+    level: startingLevels[ageGroup], streak: 0,
+    phase: 'ready', deadline: Infinity };
+  $('modeName').innerHTML = svg(modes[mode][2]) + modes[mode][0];
+  $('progress').classList.remove('urgent');
+  startActivity();
+}
+
+function begin() {
+  $('ready').hidden = true;
+  if (mode === 1) run.deadline = performance.now() + 60000;
+  nextRound();
+  tick();
+}
+
+function nextRound() {
+  clearStars();
+  $('game').removeAttribute('data-result');
+  const previousLevel = run.level;
+  if (Math.abs(run.streak) === 2) {
+    run.level = Math.max(0, Math.min(7, run.level + Math.sign(run.streak)));
+    run.streak = 0;
+  }
+  const level = run.level;
+  const change = level > previousLevel ? '↑' : level < previousLevel ? '↓' : '';
+  run.round++;
+  run.phase = 'watch';
+  run.picks = new Set();
+  $('timer').style.transform = 'scaleX(1)';
+  $('modeName').innerHTML = svg(modes[mode][2]) + activities[activity][0] + ' · ' + change + (level+1) + '级';
+  stats();
+  prepareChallenge(level);
+  run.until = performance.now() + run.duration;
+}
+
+function stats() {
+  if (mode === 0) {
+    $('progress').textContent = `第 ${run.round} / 10 题`;
+    $('score').textContent = `答对 ${run.correct} 题`;
+  } else if (mode === 1) {
+    $('score').textContent = `${run.points} 分`;
+  } else {
+    $('progress').textContent = `答对 ${run.correct} 题`;
+    $('score').innerHTML = svg('heart').repeat(run.lives);
+    $('score').setAttribute('aria-label', `剩余 ${run.lives} 颗心`);
+  }
+}
+
+function markFor(chosen, target) {
+  if (chosen) return target ? 'right' : 'wrong';
+  return run.phase === 'feedback' && target ? 'miss' : '';
+}
+
+function draw() {
+  if (run.phase === 'answer') {
+    const done = ordered() ? run.input.length : run.picks.size;
+    const total = ordered() ? run.sequence.length : run.targets.size;
+    $('hint').textContent = done ? `✓ 正确  ${done} / ${total}` : `${ordered() ? '已输入' : '已选择'}  0 / ${total}`;
+    $('timer').style.transform = `scaleX(${done/total})`;
+  }
+  drawChallenge();
+}
+
+function expired() {
+  if (performance.now() < run.deadline) return false;
+  finish();
+  return true;
+}
+
+function tick() {
+  if (expired()) return;
+  const now = performance.now();
+  if (mode === 1) {
+    const seconds = Math.ceil((run.deadline - now) / 1000);
+    if (run.seconds !== seconds) {
+      run.seconds = seconds;
+      $('progress').textContent = `剩余 ${seconds} 秒`;
+      $('progress').classList.toggle('urgent', seconds <= 10);
+    }
+  }
+  if (run.phase === 'watch') {
+    const fraction = Math.max(0, (run.until - now) / run.duration);
+    run.animateWatch?.((1-fraction)*run.duration);
+    $('timer').style.transform = `scaleX(${fraction})`;
+    if (!fraction) {
+      run.phase = 'answer';
+      play([784]);
+      ask();
+    }
+  } else if (run.phase === 'feedback') {
+    $('timer').style.transform = `scaleX(${Math.max(0, (run.until-now)/run.duration)})`;
+    if (now >= run.until) {
+      if (run.over) return finish();
+      nextRound();
+    }
+  }
+  if (mode === 1 || run.phase !== 'answer') frame = requestAnimationFrame(tick);
+}
+
+$('board').onclick = event => {
+  const cell = event.target.closest('button');
+  if (!cell || run.phase !== 'answer' || expired()) return;
+  const id = Number(cell.dataset.id);
+  if (ordered()) {
+    run.input.push(id);
+    if (run.sequence[run.input.length-1] !== id) return grade(false);
+    play([run.tones?.[id] ?? 620]);
+    if (run.input.length === run.sequence.length) return grade(true);
+  } else {
+    const key = run.options?.[id] ?? id;
+    if (run.picks.has(key)) return;
+    run.picks.add(key);
+    if (!run.targets.has(key)) return grade(false);
+    if (run.picks.size === run.targets.size) return grade(true);
+    play([523 + run.picks.size * 50]);
+  }
+  draw();
+};
+
+function clearStars() {
+  document.querySelectorAll('.confetti').forEach(el => el.remove());
+}
+
+function celebrate() {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  for (let i = 0; i < 14; i++) {
+    const star = document.createElement('i');
+    star.className = 'confetti';
+    star.innerHTML = svg('star');
+    const angle = Math.PI * i / 7;
+    star.style.setProperty('--x', Math.cos(angle) * (19 + Math.random()*12) + 'vmin');
+    star.style.setProperty('--y', Math.sin(angle) * (20 + Math.random()*14) + 'vmin');
+    star.onanimationend = () => star.remove();
+    $('game').append(star);
+  }
+}
+
+$('ready').onclick = begin;
+
+function grade(success) {
+  run.phase = 'feedback';
+  run.success = success;
+  // Count whole questions separately from the timed scoring combo.
+  run.streak = success ? Math.max(0,run.streak) + 1 : Math.min(0,run.streak) - 1;
+  run.duration = mode === 1 ? (success ? 650 : 1100) : (success ? 850 : 2100);
+  run.until = performance.now() + run.duration;
+  $('game').dataset.result = success ? 'right' : 'wrong';
+  $('timer').style.transform = 'scaleX(1)';
+  if (success) {
+    run.correct++;
+    run.combo++;
+    run.longest = Math.max(run.longest, run.combo);
+    const gain = Math.min(200, 100 + 20 * (run.combo - 1));
+    run.points += gain;
+    $('instruction').textContent = mode === 1 ? `✓ ${run.combo} 连击！ +${gain} 分` : '✓ 全都答对啦！';
+    $('hint').textContent = '记得真准，继续加油！';
+    celebrate();
+    play([659,880,1319], 'win');
+  } else {
+    run.combo = 0;
+    if (mode === 2) run.lives--;
+    $('instruction').textContent = '✕ 答错了，看看答案';
+    $('hint').innerHTML = ordered() ?
+      `<span class="bad">第 ${run.input.length} 位应为 ${run.keys[run.sequence[run.input.length-1]]}</span>` :
+      '<span class="bad">✖ 点错了</span>　<span class="missed">★ 正确位置</span>';
+    play([330,220], 'error');
+  }
+  run.over = (mode === 0 && run.round === 10) || run.lives === 0;
+  stats();
+  draw();
+  if (mode !== 1) frame = requestAnimationFrame(tick);
+}
+
+function finish() {
+  screen('result');
+  const key = `best.adaptive.${run.recordId}.${ageGroup}.${mode}`;
+  const score = mode === 1 ? run.points : run.correct;
+  const best = read(key);
+  if (score > best) save(key, score);
+  $('resultTitle').textContent = score > best ? '刷新纪录啦！' : score ? '表现真棒！' : '再试一次，慢慢来！';
+  $('total').textContent = mode === 1 ? score + ' 分' : `答对 ${score} 题`;
+  $('details').textContent = activities[activity][0] + ' · ' + $('ages').children[ageGroup].textContent + ' · ' + [
+    `轻松闯关 · 正确率 ${run.correct * 10}%`,
+    `限时挑战 · 答对 ${run.correct} 题 · 最高 ${run.longest} 连击`,
+    `生存挑战 · 共挑战 ${run.round} 题`
+  ][mode];
+  $('best').textContent = `个人最佳　${Math.max(best,score)} ${mode === 1 ? '分' : '题'}`;
+  play([523,659,784,659,1047]);
+}
+function home() {
+  screen('home');
+  $('progress').classList.remove('urgent');
+  $('score').removeAttribute('aria-label');
+}
+$('start').onclick = $('again').onclick = start;
+$('back').onclick = $('homeBtn').onclick = home;
+$('change').onclick = () => {
+  home();
+  $('modes').children[mode].focus();
+};
+</script>
+</body>
+</html>
