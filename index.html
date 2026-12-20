@@ -267,8 +267,8 @@ h2 { margin: 0; font-size: 2.7rem; line-height: 1.4; font-weight: 900; letter-sp
 #board [data-id][data-mark="wrong"]::after { content:"✕"; }
 #board [data-id][data-mark="miss"]::after { content:"★"; }
 #board.trackers { background: radial-gradient(#3aaab7,#125980); }
-.boxes { position: relative; width: 100%; height: auto; aspect-ratio: var(--columns) / 2; max-height: 74%; }
-.boxes button { position: absolute; top: 0; left: 0; width: calc(100% / var(--columns)); height: 50%; transition: none; border-radius: 20%; }
+.boxes { position: relative; width: 100%; height: auto; aspect-ratio: var(--columns) / var(--rows); }
+.boxes button { position: absolute; top: 0; left: 0; width: calc(100% / var(--columns)); height: calc(100% / var(--rows)); transition: none; border-radius: 20%; }
 .boxes button span { display: block; position: absolute; inset: 12% 9%; border-radius: 20%; background: linear-gradient(#ffe485 0 10%,#ffbc2f 11% 24%,#bd531a 24% 33%,#fe9736 33% 85%,#e86a21 86%); border: .4rem solid #ffe5a2; box-shadow: 0 .48rem #1339588c; }
 .boxes button:not(.lit) span::after { content: ''; position: absolute; width: 21%; height: 30%; top: 18%; left: 39%; background: #ffe783; border: .23rem solid #9c500d; border-radius: 30%; }
 .boxes button:not(.lit) svg { display: none; }
@@ -423,7 +423,7 @@ const activities = [
   ['闪读密码', '记住整串密码，消失后按从左到右的顺序输入。数字和符号都可能重复。'],
   ['画卡侦探', '记住画卡上的图案。部分画卡翻面后，从下方选出所有被藏起来的图案。'],
   ['倒放旋律', '看琴键依次亮起，再从最后一个开始倒着按。比如亮起 2、5、3，就按 3、5、2。'],
-  ['星盒追踪', '记住哪些盒子装着星星。盖上盒盖后盯紧它们，等交换结束再选出所有藏星星的盒子。'],
+  ['星盒追踪', '记住所有藏星星的盒子。盖上后，几组盒子可能同时朝不同方向转动。等它们停下，再点出所有藏星星的盒子。'],
 ];
 const [FLASH, CARDS, REVERSE, TRACK] = [0,1,2,3];
 let activity = FLASH;
@@ -518,16 +518,22 @@ function prepareChallenge(level) {
     board.querySelector('.tray').style.setProperty('--columns',Math.ceil(run.options.length/2));
     return;
   }
-  const count = level < 2 ? 4 : level < 5 ? 6 : 8;
-  run.columns = count/2;
-  run.targets = new Set(shuffled(Array.from({length:count},(_,i)=>i)).slice(0,1+Math.floor(level/3)));
-  run.beat = 760 - level*65;
-  run.peek = 1800 - level*90;
-  run.moves = boxMoves(count,3+level);
+  // Columns, rows, stars, turns, milliseconds per turn.
+  const [columns, rows, stars, turns, beat] = [
+    [3,2,2,4,680], [4,2,2,5,590], [4,3,2,6,510], [4,3,3,6,480],
+    [4,3,3,7,425], [4,4,3,8,390], [4,4,4,9,350], [4,4,4,10,315]
+  ][level];
+  const count = columns * rows;
+  run.columns = columns;
+  run.targets = new Set(shuffled(Array.from({length:count},(_,i)=>i)).slice(0,stars));
+  run.beat = beat;
+  run.peek = 1650 - level*70;
+  run.moves = boxMoves(columns,rows,turns);
   run.duration = run.peek + run.moves.length * run.beat;
   $('instruction').textContent = '记住藏星星的盒子';
   $('hint').textContent = `盯紧这 ${run.targets.size} 个盒子，等它们停下再选`;
   board.style.setProperty('--columns',run.columns);
+  board.style.setProperty('--rows',rows);
   board.innerHTML = '<div class="boxes">' + Array.from({length:count},(_,i) =>
     `<button disabled data-id="${i}"><span>${svg('star')}</span></button>`).join('') + '</div>';
   run.boxes = [...board.querySelectorAll('button')];
@@ -535,22 +541,46 @@ function prepareChallenge(level) {
   run.closed = false;
 }
 
-// Each move swaps neighbouring boxes along opposite arcs. Track their identities, not their screen slots.
-function boxMoves(count, steps) {
-  const slots = Array.from({length:count},(_,i)=>i), moves = [];
-  const pairs = [];
-  slots.forEach(i => {
-    if ((i+1)%run.columns) pairs.push([i,i+1]);
-    if (i<run.columns) pairs.push([i,i+run.columns]);
-  });
-  let last;
-  for (let i=0;i<steps;i++) {
-    const options = shuffled(pairs.filter(pair=>pair!==last));
-    const pair = (i%3 !== 1 && options.find(([a,b])=>run.targets.has(slots[a]) !== run.targets.has(slots[b]))) || options[0];
-    const [a,b] = pair;
-    moves.push({slots:[...slots],a,b});
-    [slots[a],slots[b]] = [slots[b],slots[a]];
-    last = pair;
+// Rotate disjoint groups one square along their perimeter. Slots contain box IDs.
+function boxMoves(cols,rows,turns) {
+  const slots = Array.from({length:cols*rows},(_,i)=>i);
+  const rings = [], moves = [], visits = slots.map(()=>0);
+  for (let y=0;y<rows-1;y++) {
+    for (let x=0;x<cols-1;x++) {
+      const a = y*cols+x, b = a+cols, c = b+cols;
+      rings.push([a,a+1,b+1,b]);
+      if (x+2<cols) rings.push([a,a+1,a+2,b+2,b+1,b]);
+      if (y+2<rows) rings.push([a,a+1,b+1,c+1,c,b]);
+    }
+  }
+  let previous = [];
+  // If every star returned to a starting square, add one mixed rotation.
+  const sameTargets = () => slots.every((id,i)=>run.targets.has(id) === run.targets.has(i));
+  for (let n=0;n<turns || (n===turns && sameTargets());n++) {
+    const focus = shuffled(run.targets).sort((a,b)=>visits[a]-visits[b])[0];
+    const options = shuffled(rings).filter(ring=>!previous.includes(ring));
+    const first = options.find(ring=>ring.some(i=>slots[i]===focus)
+      && ring.some(i=>!run.targets.has(slots[i])));
+    const mixed = ring=>ring.some(i=>run.targets.has(slots[i])) && ring.some(i=>!run.targets.has(slots[i]));
+    const groups = [first || options.find(mixed) || rings.find(mixed)];
+    for (const ring of options) {
+      if (groups.length === 3) break;
+      if (groups.every(group=>!group.some(i=>ring.includes(i)))) groups.push(ring);
+    }
+    const before = slots.slice();
+    const paths = before.map((id,from)=>({id,from,to:from,turn:0}));
+    for (const ring of groups) {
+      const turn = random(2) ? 1 : -1;
+      ring.forEach((from,i)=>{
+        const to = ring[(i+turn+ring.length)%ring.length];
+        const id = before[from];
+        slots[to] = id;
+        visits[id]++;
+        paths[from] = {id,from,to,turn};
+      });
+    }
+    moves.push(paths);
+    previous = groups;
   }
   return moves;
 }
@@ -575,14 +605,16 @@ function animateWatch(elapsed) {
   }
   const position = Math.max(0, (elapsed-run.peek)/run.beat);
   const index = Math.min(run.moves.length-1,Math.floor(position));
-  const {slots,a,b} = run.moves[index];
   const t = Math.min(1,position-index);
-  const forward = (1-Math.cos(t*Math.PI))/2, arc = Math.sin(Math.PI*t)*.42;
-  slots.forEach((id,i) => {
-    const sign = i===a ? 1 : i===b ? -1 : 0;
-    const x = i%run.columns + sign*(b-a===1 ? forward : arc);
-    const y = Math.floor(i/run.columns) + sign*(b-a===1 ? arc : forward);
-    run.boxes[id].style.transform = `translate(${x*100}%,${y*100}%)`;
+  const forward = (1-Math.cos(t*Math.PI))/2, mid = Math.sin(Math.PI*t);
+  run.moves[index].forEach(({id,from,to,turn}) => {
+    const dx = to%run.columns - from%run.columns;
+    const dy = Math.floor(to/run.columns) - Math.floor(from/run.columns);
+    const arc = turn * mid * .16;
+    const x = from%run.columns + dx*forward + dy*arc;
+    const y = Math.floor(from/run.columns) + dy*forward - dx*arc;
+    const scale = turn ? 1 - mid*.27 : 1;
+    run.boxes[id].style.transform = `translate(${x*100}%,${y*100}%) scale(${scale})`;
     if (elapsed >= run.duration) run.boxes[id].setAttribute('aria-label',`第${Math.round(y)+1}行第${Math.round(x)+1}列`);
   });
 }
